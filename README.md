@@ -1,7 +1,7 @@
 ![banner](https://github.com/madongchan/madongchan/assets/63357336/b57da0f9-1dc7-4b45-b7ca-7112e56e2845)
 
 ## Nice to meet you! 👋
-👋 Hello, I'm MaDongChan, a 24 years old Game Client developer from South Korea.
+👋 Hello, I'm MaDongChan, Game Client developer from South Korea.
 
 🚀 I am creating a blog where I discuss and study topics such as C++, C#, Unity game engine, coding tips, and everyday stories. If you are interested, please come and visit..
 [my dev blog](https://onesside-world.tistory.com/)
