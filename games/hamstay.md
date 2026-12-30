@@ -10,9 +10,11 @@ https://github.com/user-attachments/assets/0d75eed1-43b5-487f-a3e9-fcc0d2c40825
 
 ### 하숙생 행동
 
+하숙집에 사는 동물들이 다음에 할 일을 스스로 고릅니다. 기분, 성격, 가구까지의 거리로 행동마다 점수를 매기고, 점수가 높은 행동을 더 자주 고릅니다.
+
 <img src="img/hamstay-mind.png" width="100%" alt="쌓인 마음에 점수를 매겨 다음 할 일을 고르고 가구로 가서 쓰는 흐름">
 
-주인공과 이웃이 같은 식을 쓰고 값만 다릅니다.
+주인공과 이웃이 같은 계산을 쓰고, 성격에 따라 값만 다릅니다.
 
 <details><summary>클래스 보기</summary>
 
@@ -27,9 +29,11 @@ https://github.com/user-attachments/assets/0d75eed1-43b5-487f-a3e9-fcc0d2c40825
 
 ### 방 돌리기
 
+2D 도트 그림으로 된 방을 네 방향에서 볼 수 있습니다. 방이 도는 동안만 가구를 입체로 보여 줍니다.
+
 <img src="img/hamstay-turn.png" width="100%" alt="멈춘 방, 돌아가는 방, 다음 방향에서 멈춘 방">
 
-멈추면 원래 도트 그림과 같게 보입니다.
+회전이 멈추면 원래 도트 그림으로 돌아옵니다.
 
 <details><summary>클래스 보기</summary>
 
@@ -45,9 +49,11 @@ https://github.com/user-attachments/assets/0d75eed1-43b5-487f-a3e9-fcc0d2c40825
 
 ### 놀이의 공통 틀
 
+카페에서 손님을 맞고 음식을 만드는 미니게임입니다. 손님이 오고 가는 진행은 한 번만 만들고, 음식 만드는 놀이만 바꿔 끼웁니다.
+
 <img src="img/hamstay-cafe.png" width="100%" alt="손님 흐름, 갈아 끼우는 놀이, 마무리로 이어지는 구조">
 
-새 놀이는 `CafeGame`을 이어받아 만듭니다.
+놀이를 새로 만들 때는 `CafeGame` 클래스를 상속합니다.
 
 <details><summary>클래스 보기</summary>
 
@@ -62,9 +68,11 @@ https://github.com/user-attachments/assets/0d75eed1-43b5-487f-a3e9-fcc0d2c40825
 
 ### 재료 쌓기
 
+그릇에 재료를 떨어뜨려 쌓는 놀이입니다. 재료가 구르고 서로 기대는 움직임을 Unity의 물리 엔진 없이 직접 계산했습니다.
+
 <img src="img/hamstay-pile.png" width="100%" alt="재료를 놓으면 부딪히고 구르며 그릇에 쌓이는 흐름">
 
-볼록한 조각을 이어 붙여 오목한 재료도 모양대로 쌓입니다.
+오목하게 파인 재료는 볼록한 조각 여러 개로 나눠 계산합니다.
 
 <details><summary>클래스 보기</summary>
 
@@ -81,9 +89,11 @@ https://github.com/user-attachments/assets/0d75eed1-43b5-487f-a3e9-fcc0d2c40825
 
 ### 저장 보호와 기기 변경
 
+저장 파일에 문제가 생기면 원래 파일을 남겨 두고, 무엇이 문제인지 알려 줍니다.
+
 <img src="img/hamstay-save.png" width="100%" alt="저장이 망가졌을 때, 더 새 버전일 때, 읽지 못했을 때 뜨는 창">
 
-서버 없이, 저장을 글자로 복사해 다른 휴대폰에 붙여 넣을 수도 있습니다.
+휴대폰을 바꿀 때는 저장 내용을 글자로 복사해 새 휴대폰에 붙여 넣으면 이어서 할 수 있습니다. 서버는 쓰지 않습니다.
 
 <details><summary>클래스 보기</summary>
 
@@ -100,9 +110,9 @@ https://github.com/user-attachments/assets/0d75eed1-43b5-487f-a3e9-fcc0d2c40825
 
 ### 규칙과 화면 나누기
 
-<img src="img/hamstay-rules.png" width="100%" alt="Unity 쪽 코드가 규칙을 부르고, 규칙은 EditMode 시험으로 확인하는 구조">
+가구 배치나 재료 쌓기 같은 게임 규칙을 화면 코드와 분리했습니다. 덕분에 게임 화면 없이도 규칙이 맞는지 코드로 확인합니다.
 
-화면이 없어도 규칙을 확인할 수 있게 어셈블리를 나눴습니다.
+<img src="img/hamstay-rules.png" width="100%" alt="Unity 쪽 코드가 규칙을 부르고, 규칙은 EditMode 시험으로 확인하는 구조">
 
 <details><summary>클래스 보기</summary>
 
@@ -116,9 +126,9 @@ https://github.com/user-attachments/assets/0d75eed1-43b5-487f-a3e9-fcc0d2c40825
 
 ### 그림 검사
 
-<img src="img/hamstay-art.png" width="100%" alt="도트 그림의 테두리, 눈, 투명도, 구멍과 크기를 재고 벗어난 그림을 알리는 흐름">
+새 그림을 게임에 넣기 전에, 테두리 색이나 크기가 기존 그림과 맞는지 Python 스크립트로 검사합니다.
 
-새 그림을 넣기 전에 돌리는 검사입니다.
+<img src="img/hamstay-art.png" width="100%" alt="도트 그림의 테두리, 눈, 투명도, 구멍과 크기를 재고 벗어난 그림을 알리는 흐름">
 
 <details><summary>파일 보기</summary>
 

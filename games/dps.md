@@ -10,9 +10,9 @@ https://github.com/user-attachments/assets/757ec473-6bc1-4913-a2e7-8f904e306f23
 
 ### 데이터 테이블
 
-<img src="img/dps-table.png" width="100%" alt="구글 시트의 표를 DataManager가 읽어 두고 번호로 찾아 게임에 쓰는 흐름">
+아이템 정보나 제작 재료 같은 값을 코드에 적으면, 숫자 하나를 바꿀 때도 개발자가 코드를 고쳐야 합니다. 이런 값을 구글 스프레드시트에 적어 두고 게임이 읽어 쓰도록 표 22종을 만들었습니다.
 
-시트에서 수치를 고치면 코드를 바꾸지 않아도 게임에 반영됩니다. 이런 테이블 22종을 만들었습니다.
+<img src="img/dps-table.png" width="100%" alt="구글 시트의 표를 DataManager가 읽어 두고 번호로 찾아 게임에 쓰는 흐름">
 
 <details><summary>클래스 보기</summary>
 
@@ -27,9 +27,9 @@ https://github.com/user-attachments/assets/757ec473-6bc1-4913-a2e7-8f904e306f23
 
 ### 현지화
 
-<img src="img/dps-loc.png" width="100%" alt="구글 시트에서 버튼으로 SO를 받으면 게임 글자까지 자동으로 바뀌는 흐름">
+이 게임은 16개 언어를 지원하고, 번역한 문장은 구글 스프레드시트로 관리합니다. Unity 에디터에서 받기 버튼을 누르면 번역이 데이터 파일(SO)까지는 들어오지만, 게임이 실제로 읽는 번역 표에는 다시 옮겨야 했습니다. 그 구간을 자동으로 잇는 도구를 만들었습니다.
 
-버튼은 SO까지만 바꿔서, 그다음을 자동으로 잇는 도구를 만들었습니다.
+<img src="img/dps-loc.png" width="100%" alt="구글 시트에서 버튼으로 SO를 받으면 게임 글자까지 자동으로 바뀌는 흐름">
 
 <details><summary>클래스 보기</summary>
 
@@ -44,9 +44,11 @@ https://github.com/user-attachments/assets/757ec473-6bc1-4913-a2e7-8f904e306f23
 
 ### 폰트
 
+전에는 러시아어로 플레이해도 16개 언어의 폰트가 모두 메모리에 올라왔습니다. 지금 쓰는 언어의 폰트만 불러오게 바꿨습니다.
+
 <img src="img/dps-font.png" width="100%" alt="언어를 고르면 그 언어의 폰트만 불러오고 이전 폰트를 메모리에서 놓는 흐름">
 
-16개 언어의 폰트가 모두 올라오던 것을 바꿔 326.1MB를 1.5MB로 줄였습니다. (러시아어 기준)
+폰트가 차지하는 메모리가 326.1MB에서 1.5MB로 줄었습니다. (러시아어 기준)
 
 <details><summary>클래스 보기</summary>
 
@@ -62,9 +64,11 @@ https://github.com/user-attachments/assets/757ec473-6bc1-4913-a2e7-8f904e306f23
 
 ### 아이템
 
+가방, 장비, 창고 등 아이템을 담는 곳이 다섯 군데입니다. 넣기, 빼기, 합치기, 정렬은 부모 클래스에 한 번만 구현하고 다섯 곳이 상속받습니다.
+
 <img src="img/dps-item.png" width="100%" alt="ItemEntity를 BaseItemManager의 공통 규칙으로 다루고 창 다섯 곳이 상속하는 구조">
 
-칸마다 다른 점만 새로 씁니다.
+장소마다 다른 규칙만 따로 작성합니다.
 
 <details><summary>클래스 보기</summary>
 
@@ -79,9 +83,9 @@ https://github.com/user-attachments/assets/757ec473-6bc1-4913-a2e7-8f904e306f23
 
 ### 공방과 상자
 
-<img src="img/dps-cube.png" width="100%" alt="재료 걸기, 결과 확정, 연출 순서">
+공방은 아이템을 합치고, 분해하고, 새로 만들고, 강화하는 곳입니다. 네 가지 기능이 재료 올리기와 실행 순서를 같은 코드로 씁니다. 전투에서 얻은 상자를 여는 기능도 만들었습니다.
 
-합성, 분해, 제작, 제련 탭이 같은 틀을 씁니다.
+<img src="img/dps-cube.png" width="100%" alt="재료 걸기, 결과 확정, 연출 순서">
 
 <details><summary>클래스 보기</summary>
 
@@ -97,9 +101,11 @@ https://github.com/user-attachments/assets/757ec473-6bc1-4913-a2e7-8f904e306f23
 
 ### 창과 팝업
 
+다른 일을 하면서 바탕화면에 띄워 두는 게임입니다. Windows가 제공하는 Win32 API로 배경을 투명하게 만들고, 빈 곳을 클릭하면 뒤에 있는 프로그램이 클릭되게 했습니다.
+
 <img src="img/dps-window.png" width="100%" alt="창을 놓으면 가장자리에 붙고 팝업이 세 열로 열리는 흐름">
 
-창을 옮기는 요청은 모아서 한 프레임에 한 번만 보냅니다.
+창을 끌어 옮길 때는 위치를 바꾸는 요청을 모아 한 프레임에 한 번만 보냅니다.
 
 <details><summary>클래스 보기</summary>
 
@@ -114,9 +120,11 @@ https://github.com/user-attachments/assets/757ec473-6bc1-4913-a2e7-8f904e306f23
 
 ### 공용 UI
 
+여러 화면이 함께 쓰는 아이템 설명 창, 단축키 안내, 확인 창 등을 만들었습니다.
+
 <img src="img/dps-ui.png" width="100%" alt="입은 장비와 능력치를 비교하는 툴팁">
 
-툴팁은 조각을 만들어 두고 아이템에 맞게 이어 붙입니다.
+아이템 설명 창은 이름, 능력치 같은 조각을 미리 만들어 두고 아이템 종류에 맞게 이어 붙입니다.
 
 <details><summary>클래스 보기</summary>
 
@@ -134,9 +142,11 @@ https://github.com/user-attachments/assets/757ec473-6bc1-4913-a2e7-8f904e306f23
 
 ### 저장과 서버
 
+유저가 아이템을 옮기면 서버의 답을 기다리지 않고 화면에 바로 보여 줍니다. 서버가 거절하면 원래 자리로 되돌립니다.
+
 <img src="img/dps-sync.png" width="100%" alt="조작이 화면에 바로 반영되고 파일과 서버에는 모아서 보내는 흐름">
 
-저장의 뼈대와 서버에 요청하는 코드는 팀원과 나눠 만들었습니다.
+저장의 기본 구조와 서버에 요청하는 코드는 팀원과 나눠 만들었습니다.
 
 <details><summary>클래스 보기</summary>
 
@@ -150,9 +160,11 @@ https://github.com/user-attachments/assets/757ec473-6bc1-4913-a2e7-8f904e306f23
 
 ### Steam
 
+업적, 유료 추가 컨텐츠(DLC), 유저끼리 아이템을 사고파는 장터를 게임에 연결했습니다.
+
 <img src="img/dps-steam.png" width="100%" alt="업적, DLC, 무역, 우편">
 
-스킨 인앱 결제는 팀원과 함께 만들었습니다.
+스킨을 게임 안에서 결제하는 기능은 팀원과 함께 만들었습니다.
 
 <details><summary>클래스 보기</summary>
 
@@ -170,9 +182,9 @@ https://github.com/user-attachments/assets/757ec473-6bc1-4913-a2e7-8f904e306f23
 
 ### 저장 형식 검사
 
-<img src="img/dps-schema.png" width="100%" alt="저장 항목이 늘면 빌드를 멈추고 변환 단계를 만드는 흐름">
+업데이트로 저장 파일의 구조가 바뀌면 기존 유저의 진행 기록을 읽지 못할 수 있습니다. 구조가 바뀌었는데 그 변경을 기록해 두지 않으면 빌드를 멈추는 검사를 만들었습니다.
 
-업데이트한 뒤 옛 저장이 깨지는 일을 배포 전에 막습니다.
+<img src="img/dps-schema.png" width="100%" alt="저장 항목이 늘면 빌드를 멈추고 변환 단계를 만드는 흐름">
 
 <details><summary>클래스 보기</summary>
 
@@ -186,9 +198,11 @@ https://github.com/user-attachments/assets/757ec473-6bc1-4913-a2e7-8f904e306f23
 
 ### 전투 시뮬레이션
 
+게임 난이도를 확인하려고 전투를 자동으로 여러 번 돌려, 어느 스테이지에서 자주 지는지 알려 주는 도구입니다.
+
 <img src="img/dps-sim.png" width="100%" alt="조건을 정해 에디터 네 개로 나눠 돌리고 성공률을 합치는 흐름">
 
-계산식을 따로 만들지 않고 게임의 전투를 그대로 돌립니다.
+실제 게임의 전투 코드를 그대로 돌립니다. Unity 에디터 네 개가 나눠 실행합니다.
 
 <details><summary>클래스 보기</summary>
 

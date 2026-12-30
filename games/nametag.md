@@ -10,9 +10,11 @@ https://github.com/user-attachments/assets/a431430f-ae83-446f-8cd3-02086379cda3
 
 ### 네 가지 형태
 
+플레이어는 물총, 부채, 연필, 가위로 변신합니다. 모습마다 이동과 공격이 다릅니다.
+
 <img src="img/nametag-mode.png" width="100%" alt="변신해도 같은 자리에서 이어 움직이는 흐름">
 
-형태마다 이동과 공격이 달라 게임 오브젝트를 따로 두었습니다.
+변신하면 새 모습이 이전 모습의 위치에서 그대로 이어집니다.
 
 <details><summary>클래스 보기</summary>
 
@@ -27,9 +29,11 @@ https://github.com/user-attachments/assets/a431430f-ae83-446f-8cd3-02086379cda3
 
 ### 색칠
 
+연필로 변신하면 색을 빨강, 초록, 파랑으로 바꿀 수 있습니다. 바닥의 늪과 색이 다르면 느려지고 뛰지 못하므로 색을 맞춰 건넙니다.
+
 <img src="img/nametag-color.png" width="100%" alt="연필 색을 바꿔 같은 색 늪을 건너는 흐름">
 
-늪의 색은 시작할 때 무작위로 정해지고, 같은 색 벽에는 붙을 수 있습니다.
+늪의 색은 게임을 시작할 때 무작위로 정해집니다. 같은 색 벽에는 붙을 수 있습니다.
 
 <details><summary>클래스 보기</summary>
 
@@ -45,9 +49,11 @@ https://github.com/user-attachments/assets/a431430f-ae83-446f-8cd3-02086379cda3
 
 ### 바람과 지침
 
+에어컨 보스는 약한 바람과 강한 바람을 번갈아 불다가 지칩니다. 바람이 셀수록 장애물이 빠르게 날아옵니다.
+
 <img src="img/nametag-wind.png" width="100%" alt="에어컨 보스가 약풍이나 강풍을 뿜고 지치는 흐름">
 
-지친 보스를 기절시키는 처리는 팀 코드입니다.
+지친 보스를 기절시키는 부분은 팀원이 만들었습니다.
 
 <details><summary>클래스 보기</summary>
 
@@ -64,9 +70,11 @@ https://github.com/user-attachments/assets/a431430f-ae83-446f-8cd3-02086379cda3
 
 ### 색 맞추기
 
+청소기 보스는 색이 계속 바뀝니다. 보스와 같은 색의 종이를 맞혀야 체력이 줄어듭니다.
+
 <img src="img/nametag-boss.png" width="100%" alt="보스와 같은 색 종이는 체력을 줄이고, 다른 색 종이는 탄막을 부르는 규칙">
 
-돌아설 때 일정 확률로 색깔 벽이 내려옵니다.
+보스가 돌아설 때 가끔 색깔 벽이 내려옵니다.
 
 <details><summary>클래스 보기</summary>
 
@@ -81,9 +89,11 @@ https://github.com/user-attachments/assets/a431430f-ae83-446f-8cd3-02086379cda3
 
 ### 종이 장치
 
+보스에게 떨어뜨릴 종이를 모으는 장치입니다. 물총으로 종이를 뽑아 뭉치고, 부채 바람으로 떨어뜨립니다.
+
 <img src="img/nametag-paper.png" width="100%" alt="물총으로 종이를 뽑아 거미줄에 모으고 부채 바람으로 발판을 뒤집는 흐름">
 
-빨강, 초록, 파랑 장치가 따로 있습니다. 아래 표는 빨강 쪽 이름입니다.
+빨강, 초록, 파랑 장치가 따로 있고, 아래 표에는 빨강 장치의 클래스만 적었습니다.
 
 <details><summary>클래스 보기</summary>
 
@@ -98,9 +108,9 @@ https://github.com/user-attachments/assets/a431430f-ae83-446f-8cd3-02086379cda3
 
 ### 탄막
 
-<img src="img/nametag-bullet.png" width="100%" alt="발사할 때마다 시작 각도가 바뀌어 회전하는 탄막">
+보스와 다른 색의 종이를 맞히면 보스가 6.5초 동안 총알을 쏟아 냅니다.
 
-다른 색 종이를 맞히면 6.5초 동안 쏩니다.
+<img src="img/nametag-bullet.png" width="100%" alt="발사할 때마다 시작 각도가 바뀌어 회전하는 탄막">
 
 <details><summary>클래스 보기</summary>
 
