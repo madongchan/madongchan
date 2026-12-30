@@ -14,17 +14,14 @@
 <img src="docs/badge/ugui.png" height="32" alt="uGUI">
 <img src="docs/badge/addressables.png" height="32" alt="Addressables">
 <img src="docs/badge/unitask.png" height="32" alt="UniTask">
-<img src="docs/badge/spine.png" height="32" alt="Spine"><br>
-<img src="docs/badge/unreal.png" height="32" alt="Unreal Blueprint">
-<img src="docs/badge/cpp.png" height="32" alt="C++">
-<img src="docs/badge/dx11.png" height="32" alt="DirectX 11">
-<img src="docs/badge/hlsl.png" height="32" alt="HLSL">
-<img src="docs/badge/sqlite.png" height="32" alt="SQLite">
-<img src="docs/badge/python.png" height="32" alt="Python"><br>
-<img src="docs/badge/steam.png" height="32" alt="Steam">
+<img src="docs/badge/steamworks.png" height="32" alt="Steamworks SDK"><br>
 <img src="docs/badge/gplay.png" height="32" alt="Google Play">
-<img src="docs/badge/appstore.png" height="32" alt="App Store">
-<img src="docs/badge/git.png" height="32" alt="Git">
+<img src="docs/badge/steam.png" height="32" alt="Steam">
+<img src="docs/badge/stove.png" height="32" alt="Stove"><br>
+<img src="docs/badge/cpp.png" height="32" alt="C++">
+<img src="docs/badge/unreal.png" height="32" alt="Unreal Engine">
+<img src="docs/badge/sql.png" height="32" alt="SQL">
+<img src="docs/badge/win32.png" height="32" alt="Win32 API">
 </p>
 
 <p align="center"><a href="mailto:mdc0078@gmail.com">mdc0078@gmail.com</a> &nbsp;·&nbsp; <a href="https://onesside-world.tistory.com/">onesside-world 블로그</a></p>
