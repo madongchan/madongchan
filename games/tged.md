@@ -2,7 +2,7 @@
 
 [Google Play에서 보기](https://play.google.com/store/apps/details?id=com.detailgames.tged)
 
-<img src="img/tged-map.png" width="100%" alt="도전, 성장, 순위와 보상, 로비 네 묶음으로 본 만든 것">
+<img src="img/tged-map.png" width="100%" alt="도전, 성장, 순위와 보상, 로비, 배포 다섯 묶음으로 본 만든 것">
 
 ## 1. 도전
 
@@ -125,6 +125,25 @@
 | `UserCharacter` | 행동 뽑기, 재생, 멈추기 |
 | `CharacterLobbyProduct` | 영웅별 행동 표 |
 | `UnitArrangeHelper` | 영웅을 눌렀을 때 행동 시작 |
+
+</details>
+
+## 5. 배포
+
+### CDN
+
+<img src="img/tged-cdn.png" width="100%" alt="게임 리소스를 Addressables 번들로 빌드해 CDN에 올리고 게임이 내려받는 흐름">
+
+2026년 6월부터 맡았고, 게임이 내려받는 코드는 팀원이 만들었습니다.
+
+<details><summary>한 일 보기</summary>
+
+| 일 | 내용 |
+|:--|:--|
+| 브랜치 | 버전마다 브랜치를 나누고 작업을 모음 |
+| 번들 | Addressables 번들을 빌드해 CDN에 올림 |
+| 내부 테스트 | Android 빌드를 만들어 Google Play 내부 테스트에 올림 |
+| 핫픽스 | 고친 커밋만 옮긴 브랜치로 따로 빌드 |
 
 </details>
 

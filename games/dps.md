@@ -8,6 +8,23 @@ https://github.com/user-attachments/assets/757ec473-6bc1-4913-a2e7-8f904e306f23
 
 ## 1. 데이터
 
+### 표
+
+<img src="img/dps-table.png" width="100%" alt="구글 시트의 표를 DataManager가 읽어 두고 번호로 찾아 게임에 쓰는 흐름">
+
+아이템, 장비, 공방, 상자, DLC, 업적 등 표 22개를 더했습니다.
+
+<details><summary>클래스 보기</summary>
+
+| 클래스 | 하는 일 |
+|:--|:--|
+| `DataManager` | 시작할 때 표를 함께 읽음. 표마다 파일을 나누고 팀원과 나눠 만듦 |
+| `ItemConfig`, `EquipmentConfig` | 아이템과 장비 |
+| `CraftConfig`, `CubeLevelRange` | 제작과 합성 조건 |
+| `CraftRandombag`, `ItemRandombag` | 제작과 상자의 뽑기 묶음 |
+
+</details>
+
 ### 현지화
 
 <img src="img/dps-loc.png" width="100%" alt="구글 시트에서 버튼으로 SO를 받으면 게임 글자까지 자동으로 바뀌는 흐름">
@@ -21,7 +38,23 @@ https://github.com/user-attachments/assets/757ec473-6bc1-4913-a2e7-8f904e306f23
 | `LocalizationSyncBase` | SO가 바뀌면 StringTable에 추가, 수정, 삭제를 맞춤. 표마다 타입과 경로만 정하면 됨 |
 | `LocalizationSyncGuard` | 컴파일 중이면 미루고, Key가 겹치면 멈춤 |
 | `AutoLocalizedText` | 목록에서 문구를 검색해 고르면 언어에 맞게 바뀜 |
-| `AutoLocalizedFont` | 언어에 맞는 폰트로 바꿈 |
+| `LocalizationPrune` | 시트에서 지운 뒤 남은 Key를 정리 |
+
+</details>
+
+### 폰트
+
+<img src="img/dps-font.png" width="100%" alt="언어를 고르면 그 언어의 폰트만 불러오고 이전 폰트를 메모리에서 놓는 흐름">
+
+꺼져 있는 글자가 이전 폰트를 쥐고 있어, 그 연결까지 끊습니다.
+
+<details><summary>클래스 보기</summary>
+
+| 클래스 | 하는 일 |
+|:--|:--|
+| `LocalizedFontHandler` | 지금 언어의 폰트 묶음을 불러오고 이전 묶음을 놓음 |
+| `AutoLocalizedFont` | 글자마다 언어에 맞는 폰트로 바꿈 |
+| `LocalizedDropdownFont` | 드롭다운 목록의 폰트를 바꿈 |
 
 </details>
 
@@ -119,7 +152,7 @@ https://github.com/user-attachments/assets/757ec473-6bc1-4913-a2e7-8f904e306f23
 
 <img src="img/dps-steam.png" width="100%" alt="업적, DLC, 무역, 우편">
 
-결제는 팀원이 만들었습니다.
+스킨 인앱 결제는 팀원과 함께 만들었습니다.
 
 <details><summary>클래스 보기</summary>
 
