@@ -4,8 +4,7 @@
 
 <p align="center">
 <b>Unity 게임 클라이언트 개발자</b><br>
-게임 속 시스템과 UI, 팀이 함께 쓰는 개발 도구를 만듭니다.<br>
-지금은 <a href="https://github.com/madongchan/madongchan/blob/main/games/hamstay.md">쪼꼬미즈 : 햄스테이</a>를 혼자 만들고 있습니다.
+게임 속 시스템과 UI, 팀이 함께 쓰는 개발 도구를 만듭니다.
 </p>
 
 <p align="center">
@@ -16,7 +15,7 @@
 <img src="https://img.shields.io/badge/HLSL-2f6f4f?style=flat-square" alt="HLSL">
 </p>
 
-<p align="center"><a href="mailto:mdc0078@gmail.com">mdc0078@gmail.com</a></p>
+<p align="center"><a href="mailto:mdc0078@gmail.com">mdc0078@gmail.com</a> &nbsp;·&nbsp; <a href="https://onesside-world.tistory.com/">onesside-world 블로그</a></p>
 
 ## 만든 것
 
