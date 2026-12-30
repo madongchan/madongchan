@@ -5,29 +5,45 @@
 Steam과 모바일 게임의 출시와 라이브 운영을 경험한 Unity 게임 클라이언트 개발자입니다. 게임마다 다시 짜던 코드는 [UniCore](https://github.com/madongchan/UniCore)로 묶어 공개했습니다.
 
 <!-- top -->
-<p align="center">
-<a href="mailto:mdc0078@gmail.com"><img src="docs/top/k-mail.png" width="24%" alt="메일 mdc0078@gmail.com"></a>
-<a href="https://onesside-world.tistory.com/"><img src="docs/top/k-blog.png" width="24%" alt="공부한 글 onesside-world 블로그"></a>
-<a href="https://github.com/madongchan/Unity-Practice"><img src="docs/top/k-unity.png" width="24%" alt="Unity 연습 코드 멀티플레이, 디자인 패턴"></a>
-<a href="https://github.com/madongchan/Algorithm-Practice"><img src="docs/top/k-algo.png" width="24%" alt="알고리즘 풀이 48문제"></a>
+<p>
+<a href="mailto:mdc0078@gmail.com"><img src="docs/top/k-mail.png" width="32%" alt="메일 mdc0078@gmail.com"></a>
 </p>
 
-## 만든 게임과 코드
+## 만든 것
 
-그림을 누르면 직접 만든 시스템을 그림으로 볼 수 있습니다.
+그림을 누르면 직접 구현한 내용을 볼 수 있습니다.
+
+### 게임
 
 <table>
 <tr>
-<td width="25%" valign="top"><a href="https://github.com/madongchan/madongchan/blob/main/games/dps.md"><img src="docs/top/dps.png" width="100%" alt="DPS: 데스크탑 황혼 원정대"></a><br><b><a href="https://github.com/madongchan/madongchan/blob/main/games/dps.md">DPS: 데스크탑 황혼 원정대</a></b><br>Steam 출시<br>방치형 RPG</td>
-<td width="25%" valign="top"><a href="https://github.com/madongchan/madongchan/blob/main/games/tged.md"><img src="docs/top/tged.png" width="100%" alt="촤라락 디펜스"></a><br><b><a href="https://github.com/madongchan/madongchan/blob/main/games/tged.md">촤라락 디펜스</a></b><br>Android, iOS 출시<br>모바일 디펜스</td>
-<td width="25%" valign="top"><a href="https://github.com/madongchan/madongchan/blob/main/games/shambles.md"><img src="docs/top/shambles.png" width="100%" alt="샴블즈"></a><br><b><a href="https://github.com/madongchan/madongchan/blob/main/games/shambles.md">샴블즈</a></b><br>Steam, Google Play 출시<br>덱빌딩 로그라이크</td>
-<td width="25%" valign="top"><a href="https://github.com/madongchan/madongchan/blob/main/games/papa.md"><img src="docs/top/papa.png" width="100%" alt="We're Here, Papa"></a><br><b><a href="https://github.com/madongchan/madongchan/blob/main/games/papa.md">We're Here, Papa</a></b><br>Steam 출시<br>VR 공포 게임</td>
+<td width="33%" valign="top"><a href="https://github.com/madongchan/madongchan/blob/main/games/dps.md"><img src="docs/top/dps.png" width="100%" alt="DPS: 데스크탑 황혼 원정대"></a><br><b><a href="https://github.com/madongchan/madongchan/blob/main/games/dps.md">DPS: 데스크탑 황혼 원정대</a></b><br>Steam 출시<br>방치형 RPG</td>
+<td width="33%" valign="top"><a href="https://github.com/madongchan/madongchan/blob/main/games/tged.md"><img src="docs/top/tged.png" width="100%" alt="촤라락 디펜스"></a><br><b><a href="https://github.com/madongchan/madongchan/blob/main/games/tged.md">촤라락 디펜스</a></b><br>Android, iOS 출시<br>웹툰 원작 디펜스</td>
+<td width="33%" valign="top"><a href="https://github.com/madongchan/madongchan/blob/main/games/shambles.md"><img src="docs/top/shambles.png" width="100%" alt="샴블즈: 종말의 후손들"></a><br><b><a href="https://github.com/madongchan/madongchan/blob/main/games/shambles.md">샴블즈: 종말의 후손들</a></b><br>Steam, Google Play 출시<br>덱빌딩 로그라이크</td>
 </tr>
 <tr>
-<td width="25%" valign="top"><a href="https://github.com/madongchan/madongchan/blob/main/games/nametag.md"><img src="docs/top/nametag.png" width="100%" alt="이름표는 멈추지 않아!"></a><br><b><a href="https://github.com/madongchan/madongchan/blob/main/games/nametag.md">이름표는 멈추지 않아!</a></b><br>Google Play 출시<br>2D 플랫포머</td>
-<td width="25%" valign="top"><a href="https://github.com/madongchan/madongchan/blob/main/games/hamstay.md"><img src="docs/top/hamstay.png" width="100%" alt="쪼꼬미즈 : 햄스테이"></a><br><b><a href="https://github.com/madongchan/madongchan/blob/main/games/hamstay.md">쪼꼬미즈 : 햄스테이</a></b><br>혼자 개발 중<br>하숙집 꾸미기 게임</td>
-<td width="25%" valign="top"><a href="https://github.com/madongchan/madongchan/blob/main/games/unicore.md"><img src="docs/top/unicore.png" width="100%" alt="UniCore"></a><br><b><a href="https://github.com/madongchan/madongchan/blob/main/games/unicore.md">UniCore</a></b><br>코드 공개<br>Unity 라이브러리</td>
-<td width="25%" valign="top"><a href="https://github.com/madongchan/madongchan/blob/main/games/dx11.md"><img src="docs/top/dx11.png" width="100%" alt="DirectX 11 배틀로얄 장면"></a><br><b><a href="https://github.com/madongchan/madongchan/blob/main/games/dx11.md">DirectX 11 배틀로얄 장면</a></b><br>학교 과제<br>엔진 없이 만든 3D 장면</td>
+<td width="33%" valign="top"><a href="https://github.com/madongchan/madongchan/blob/main/games/papa.md"><img src="docs/top/papa.png" width="100%" alt="We're Here, Papa"></a><br><b><a href="https://github.com/madongchan/madongchan/blob/main/games/papa.md">We're Here, Papa</a></b><br>Steam 출시<br>VR 공포 게임</td>
+<td width="33%" valign="top"><a href="https://github.com/madongchan/madongchan/blob/main/games/nametag.md"><img src="docs/top/nametag.png" width="100%" alt="이름표는 멈추지 않아!"></a><br><b><a href="https://github.com/madongchan/madongchan/blob/main/games/nametag.md">이름표는 멈추지 않아!</a></b><br>Google Play 출시<br>2D 플랫포머</td>
+<td width="33%" valign="top"><a href="https://github.com/madongchan/madongchan/blob/main/games/hamstay.md"><img src="docs/top/hamstay.png" width="100%" alt="쪼꼬미즈 : 햄스테이"></a><br><b><a href="https://github.com/madongchan/madongchan/blob/main/games/hamstay.md">쪼꼬미즈 : 햄스테이</a></b><br>개발 중, 웹 체험판 공개<br>하숙집 꾸미기 게임</td>
+</tr>
+</table>
+
+### 라이브러리와 프로젝트
+
+<table>
+<tr>
+<td width="33%" valign="top"><a href="https://github.com/madongchan/madongchan/blob/main/games/unicore.md"><img src="docs/top/unicore.png" width="266" alt="UniCore"></a><br><b><a href="https://github.com/madongchan/madongchan/blob/main/games/unicore.md">UniCore</a></b><br>Unity C# 라이브러리</td>
+<td width="33%" valign="top"><a href="https://github.com/madongchan/madongchan/blob/main/games/dx11.md"><img src="docs/top/dx11.png" width="266" alt="DirectX 11 배틀로얄 장면"></a><br><b><a href="https://github.com/madongchan/madongchan/blob/main/games/dx11.md">DirectX 11 배틀로얄 장면</a></b><br>컴퓨터 그래픽스 프로젝트</td>
+</tr>
+</table>
+
+### 공부
+
+<table>
+<tr>
+<td width="33%" valign="top"><a href="https://onesside-world.tistory.com/"><img src="docs/top/blog.png" width="100%" alt="onesside-world 블로그"></a><br><b><a href="https://onesside-world.tistory.com/">onesside-world 블로그</a></b><br>프로그래밍을 공부하며 정리한 글</td>
+<td width="33%" valign="top"><a href="https://github.com/madongchan/Unity-Practice"><img src="docs/top/unity.png" width="100%" alt="Unity-Practice"></a><br><b><a href="https://github.com/madongchan/Unity-Practice">Unity-Practice</a></b><br>멀티플레이와 디자인 패턴 예제</td>
+<td width="33%" valign="top"><a href="https://github.com/madongchan/Algorithm-Practice"><img src="docs/top/algo.png" width="100%" alt="Algorithm-Practice"></a><br><b><a href="https://github.com/madongchan/Algorithm-Practice">Algorithm-Practice</a></b><br>백준, LeetCode 등 48문제</td>
 </tr>
 </table>
 
@@ -50,9 +66,9 @@ Steam과 모바일 게임의 출시와 라이브 운영을 경험한 Unity 게�
 <td valign="top">
 <h4>게임 기능</h4>
 <ul>
-<li><b>아이템 시스템</b><br>가방, 장비, 창고, 공방, 무역에서 아이템을 다룹니다. <code>ItemEntity</code>가 아이템 하나의 종류, 개수, 잠금, 박은 보석을 담고, <code>BaseItemManager</code>가 넣기, 빼기, 합치기, 정렬을 맡습니다. 다섯 곳은 이 클래스를 상속해 각자의 규칙만 더합니다.</li>
-<li><b>공방</b><br>아이템을 합성, 분해, 제작, 제련하는 곳입니다. 재료 올리기와 실행 순서는 <code>CubeBasePopupView</code>에 한 번만 만들고, 네 기능이 재료 규칙만 바꿔 씁니다. 공방을 닫아도 계속되는 자동 합성도 있습니다.</li>
-<li><b>상자와 뽑기</b><br>전투에서 얻은 상자를 모아 한 번에 여는 <code>DropManager</code>와, 합성, 제작, 상자가 함께 쓰는 뽑기 <code>RollBag</code>을 만들었습니다.</li>
+<li><b>아이템 시스템</b><br>가방, 장비, 창고, 공방, 무역에서 아이템을 다룹니다. <code>ItemEntity</code>가 아이템 하나의 종류, 개수, 잠금, 박은 보석을 담고, <code>BaseItemManager</code>가 넣기, 빼기, 합치기, 정렬을 맡습니다. 가방과 장비 같은 다섯 곳은 <code>BaseItemManager</code>를 상속해 각자의 규칙만 더합니다.</li>
+<li><b>공방</b><br>아이템을 합성, 분해, 제작, 제련하는 곳입니다. 재료 올리기와 실행 순서는 <code>CubeBasePopupView</code>에 한 번만 만들고, 합성부터 제련까지 네 기능은 재료 규칙만 바꿔 씁니다. 공방을 닫아도 계속되는 자동 합성도 있습니다.</li>
+<li><b>상자와 뽑기</b><br>전투에서 얻은 상자를 모아 한 번에 여는 <code>DropManager</code>와, 정해 둔 확률로 결과를 뽑는 <code>RollBag</code>을 만들었습니다. 합성, 제작, 상자가 모두 <code>RollBag</code>으로 결과를 정합니다.</li>
 <li><b>바탕화면 위의 게임 창</b><br>다른 일을 하면서 바탕화면에 띄워 두는 게임입니다. Windows가 제공하는 Win32 API로 투명한 배경, 빈 곳을 누르면 뒤 프로그램이 클릭되는 기능, 모니터별 화면 배율, 트레이 메뉴를 구현했습니다.</li>
 <li><b>공용 UI</b><br>장비를 비교하는 설명 창, 지금 쓸 수 있는 단축키 안내, 보이는 줄만 만들어 쓰는 기록 목록, 확인 창, 튜토리얼을 만들었습니다.</li>
 </ul>
@@ -60,7 +76,7 @@ Steam과 모바일 게임의 출시와 라이브 운영을 경험한 Unity 게�
 <ul>
 <li><b>데이터 테이블 22종</b><br>아이템, 공방, 상자, 업적 등의 정보를 구글 스프레드시트에 적고 게임이 읽어 씁니다. 게임을 시작할 때 <code>DataManager</code>가 표를 모두 불러오고, 다른 코드는 번호로 필요한 줄을 찾습니다.</li>
 <li><b>16개 언어 번역 동기화</b><br>번역도 구글 스프레드시트로 관리합니다. 시트를 새로 받으면 Unity의 번역 표에 문장을 추가하고, 고치고, 지우는 일을 <code>LocalizationSyncBase</code>가 자동으로 합니다.</li>
-<li><b>번역 글자 컴포넌트</b><br>UI 글자에 <code>AutoLocalizedText</code>를 붙이면 목록에서 문장을 검색해 고를 수 있습니다. 유저가 언어를 바꾸면 글자와 폰트가 함께 바뀌고, 폰트는 지금 언어의 것만 불러옵니다.</li>
+<li><b>번역 글자 컴포넌트</b><br>개발자가 화면의 글자에 <code>AutoLocalizedText</code>를 붙이면, Unity 에디터에서 번역 문장을 검색해 고를 수 있습니다. 유저가 언어를 바꾸면 글자와 폰트가 함께 바뀌고, 폰트는 지금 언어의 것만 불러옵니다.</li>
 </ul>
 <h4>서버와 Steam</h4>
 <ul>
@@ -102,7 +118,7 @@ Steam과 모바일 게임의 출시와 라이브 운영을 경험한 Unity 게�
 </ul>
 <h4>배포</h4>
 <ul>
-<li><b>CDN 배포</b><br>게임의 그림과 데이터 일부는 앱에 넣지 않고 파일 배포용 서버(CDN)에서 내려받습니다. 업데이트로 바뀐 파일을 Unity Addressables로 묶어 CDN에 올렸습니다.</li>
+<li><b>CDN 배포</b><br>게임의 그림과 데이터 일부는 앱에 넣지 않고 파일 배포용 서버(CDN)에서 내려받습니다. 업데이트로 바뀐 파일을 Addressables(에셋을 묶어 따로 내려받게 하는 Unity 기능)로 묶어 CDN에 올렸습니다.</li>
 <li><b>라이브 업데이트</b><br>버전별 브랜치를 관리하고 Android 테스트 빌드를 만들어 Google Play 내부 테스트에 올렸습니다. 급한 버그는 고친 부분만 옮겨(체리픽) 따로 빌드했습니다.</li>
 </ul>
 </td>
@@ -157,7 +173,7 @@ Steam과 모바일 게임의 출시와 라이브 운영을 경험한 Unity 게�
 </ul>
 <h4>공포 연출</h4>
 <ul>
-<li><b>쫓아오는 귀신</b><br>언리얼의 Behavior Tree로 귀신의 다음 행동을 고르고, NavMesh로 플레이어까지 가는 길을 찾습니다.</li>
+<li><b>쫓아오는 귀신</b><br>플레이어를 찾아 쫓아오는 적입니다. 다음 행동은 언리얼의 Behavior Tree(조건에 따라 행동을 고르는 기능)로 정하고, 길은 NavMesh(걸을 수 있는 바닥 정보)로 찾습니다.</li>
 <li><b>이벤트</b><br>플레이어가 정해 둔 자리에 들어서면 컷신이나 이벤트가 시작됩니다.</li>
 <li><b>부딪히는 소리</b><br>물건이 부딪힌 속도와 재질을 언리얼 물리 기능에서 받아 알맞은 소리를 재생합니다.</li>
 </ul>
@@ -169,7 +185,7 @@ Steam과 모바일 게임의 출시와 라이브 운영을 경험한 Unity 게�
 </tr>
 </table>
 
-## 개인·팀 작업
+## 개인·팀 게임
 
 <table>
 <tr>
@@ -199,6 +215,37 @@ Steam과 모바일 게임의 출시와 라이브 운영을 경험한 Unity 게�
 </ul>
 </td>
 </tr>
+<tr>
+<td width="42%" valign="top"><a href="https://github.com/madongchan/madongchan/blob/main/games/nametag.md"><img src="docs/nametag.gif" width="100%" alt="이름표는 멈추지 않아!"></a>
+<h3><a href="https://github.com/madongchan/madongchan/blob/main/games/nametag.md">이름표는 멈추지 않아!</a></h3>
+<p>이름표가 주인을 찾아가는 2D 플랫포머</p>
+<p><b>기간</b> 2021.09 ~ 2022.11<br>
+<b>인원</b> 6명 (그래픽 3, 클라이언트 3), 팀장<br>
+<b>출시</b> Google Play, <b>2022 홍익대 공모전 우수상</b></p>
+<p><code>Unity</code> <code>C#</code></p>
+</td>
+<td valign="top">
+<h4>플레이어</h4>
+<ul>
+<li><b>네 가지 변신</b><br>플레이어는 물총, 부채, 연필, 가위로 변신합니다. 모습마다 다른 이동과 공격을 구현했습니다.</li>
+<li><b>연필 색 바꾸기</b><br>연필로 변신하면 색을 바꿀 수 있습니다. 바닥의 늪과 색을 맞춰 건너고, 같은 색 벽에는 붙습니다.</li>
+</ul>
+<h4>보스</h4>
+<ul>
+<li><b>에어컨 보스</b><br>약한 바람과 강한 바람을 번갈아 불다가 지칩니다. 바람이 셀수록 장애물이 빠르게 날아옵니다.</li>
+<li><b>청소기 보스</b><br>보스와 같은 색의 종이를 맞혀야 체력이 줄고, 다른 색을 맞히면 탄막으로 반격합니다. 물총과 부채로 종이를 모아 떨어뜨리는 장치도 만들었습니다.</li>
+</ul>
+<h4>팀장</h4>
+<ul>
+<li><b>일정과 출시</b><br>6명 팀의 일정과 기술 의견을 조율해 Google Play에 출시했습니다.</li>
+</ul>
+</td>
+</tr>
+</table>
+
+## 개인 프로젝트
+
+<table>
 <tr>
 <td width="42%" valign="top"><a href="https://github.com/madongchan/madongchan/blob/main/games/unicore.md"><img src="https://raw.githubusercontent.com/madongchan/UniCore/main/Documentation~/images/demo.gif" width="100%" alt="UniCore"></a>
 <h3><a href="https://github.com/madongchan/madongchan/blob/main/games/unicore.md">UniCore</a></h3>
@@ -244,32 +291,6 @@ Steam과 모바일 게임의 출시와 라이브 운영을 경험한 Unity 게�
 <ul>
 <li><b>노멀 매핑</b><br>평평한 바닥에 요철이 있는 것처럼 보이게 하는 기법입니다. 표면의 방향을 담은 이미지를 읽어 빛을 계산하는 셰이더를 HLSL로 작성했습니다.</li>
 <li><b>점 조명</b><br>전구처럼 멀어질수록 어두워지는 조명 3개를 그래픽스 수업의 예제 코드에 더했습니다.</li>
-</ul>
-</td>
-</tr>
-<tr>
-<td width="42%" valign="top"><a href="https://github.com/madongchan/madongchan/blob/main/games/nametag.md"><img src="docs/nametag.gif" width="100%" alt="이름표는 멈추지 않아!"></a>
-<h3><a href="https://github.com/madongchan/madongchan/blob/main/games/nametag.md">이름표는 멈추지 않아!</a></h3>
-<p>이름표가 주인을 찾아가는 2D 플랫포머</p>
-<p><b>기간</b> 2021.09 ~ 2022.11<br>
-<b>인원</b> 6명 (그래픽 3, 클라이언트 3), 팀장<br>
-<b>출시</b> Google Play, <b>2022 홍익대 공모전 우수상</b></p>
-<p><code>Unity</code> <code>C#</code></p>
-</td>
-<td valign="top">
-<h4>플레이어</h4>
-<ul>
-<li><b>네 가지 변신</b><br>플레이어는 물총, 부채, 연필, 가위로 변신합니다. 모습마다 다른 이동과 공격을 구현했습니다.</li>
-<li><b>연필 색 바꾸기</b><br>연필로 변신하면 색을 바꿀 수 있습니다. 바닥의 늪과 색을 맞춰 건너고, 같은 색 벽에는 붙습니다.</li>
-</ul>
-<h4>보스</h4>
-<ul>
-<li><b>에어컨 보스</b><br>약한 바람과 강한 바람을 번갈아 불다가 지칩니다. 바람이 셀수록 장애물이 빠르게 날아옵니다.</li>
-<li><b>청소기 보스</b><br>보스와 같은 색의 종이를 맞혀야 체력이 줄고, 다른 색을 맞히면 탄막으로 반격합니다. 물총과 부채로 종이를 모아 떨어뜨리는 장치도 만들었습니다.</li>
-</ul>
-<h4>팀장</h4>
-<ul>
-<li><b>일정과 출시</b><br>6명 팀의 일정과 기술 의견을 조율해 Google Play에 출시했습니다.</li>
 </ul>
 </td>
 </tr>
