@@ -1,6 +1,8 @@
 <img src="img/nametag-cover.png" width="100%" alt="이름표는 멈추지 않아! 2021년 9월부터 2022년 11월까지, 6명 팀의 팀장 겸 클라이언트 개발">
 
-[게임 플레이 영상](https://youtu.be/8IWXUfZWquc) · [저장소 보기](https://github.com/madongchan/NameTagGame)
+[유튜브에서 크게 보기](https://youtu.be/8IWXUfZWquc) · [저장소 보기](https://github.com/madongchan/NameTagGame)
+
+https://github.com/user-attachments/assets/a431430f-ae83-446f-8cd3-02086379cda3
 
 <img src="img/nametag-map.png" width="100%" alt="만든 것 세 묶음: 변신, 에어컨 보스, 청소기 보스">
 

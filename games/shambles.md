@@ -1,6 +1,6 @@
 <img src="img/sh-cover.png" width="100%" alt="샴블즈: 종말의 후손들. 2024년 1월부터 12월까지, 7명 팀에서 게임 클라이언트 개발">
 
-[Steam 상점에서 보기](https://store.steampowered.com/app/2289630/)
+[Steam 상점에서 보기](https://store.steampowered.com/app/2289630/) · [공식 티저 영상](https://youtu.be/nS2DFa193OY)
 
 <img src="img/sh-map.png" width="100%" alt="전투, 업적, 메뉴, 기록 네 묶음으로 본 만든 것">
 

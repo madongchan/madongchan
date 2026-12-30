@@ -1,6 +1,6 @@
 <img src="img/papa-cover.png" width="100%" alt="We're Here, Papa. 2023년 7월부터 2025년 2월까지, 5명 팀에서 게임 클라이언트 개발">
 
-[Steam 상점에서 보기](https://store.steampowered.com/app/3297360/) · [소개 영상](https://www.youtube.com/watch?v=1xOQ37HIguE)
+[Steam 상점에서 보기](https://store.steampowered.com/app/3297360/)
 
 <img src="img/papa-map.png" width="100%" alt="손, 귀신, 연출, 자막 네 묶음으로 본 만든 것">
 

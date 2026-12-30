@@ -1,6 +1,8 @@
 <img src="img/hamstay-cover.png" width="100%" alt="쪼꼬미즈 : 햄스테이. 1인 개발, 진행 중, Unity">
 
-[브라우저에서 바로 해 보기](https://madongchan.github.io/hamster-house/)
+[브라우저에서 바로 해 보기](https://madongchan.github.io/hamster-house/) · [유튜브에서 크게 보기](https://youtu.be/gCIdtwZozxU)
+
+https://github.com/user-attachments/assets/0d75eed1-43b5-487f-a3e9-fcc0d2c40825
 
 <img src="img/hamstay-all.png" width="100%" alt="만든 것: 하숙집, 가게 놀이, 저장, 개발 도구">
 
