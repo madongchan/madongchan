@@ -8,29 +8,46 @@
 지금은 <a href="https://github.com/madongchan/madongchan/blob/main/games/hamstay.md">쪼꼬미즈 : 햄스테이</a>를 혼자 만들고 있습니다.
 </p>
 
-<p align="center">
-<img src="docs/badge/unity.png" height="32" alt="Unity">
-<img src="docs/badge/csharp.png" height="32" alt="C#">
-<img src="docs/badge/ugui.png" height="32" alt="uGUI">
-<img src="docs/badge/addressables.png" height="32" alt="Addressables">
-<img src="docs/badge/unitask.png" height="32" alt="UniTask">
-<img src="docs/badge/steamworks.png" height="32" alt="Steamworks SDK"><br>
-<img src="docs/badge/gplay.png" height="32" alt="Google Play">
-<img src="docs/badge/steam.png" height="32" alt="Steam">
-<img src="docs/badge/stove.png" height="32" alt="Stove"><br>
-<img src="docs/badge/cpp.png" height="32" alt="C++">
-<img src="docs/badge/unreal-engine.png" height="32" alt="Unreal Engine">
-<img src="docs/badge/sql.png" height="32" alt="SQL">
-<img src="docs/badge/win32.png" height="32" alt="Win32 API">
-</p>
+<div align="center">
+<table>
+<tr>
+<td><b>주력</b></td>
+<td>
+<img src="docs/badge/unity.png" height="30" alt="Unity">
+<img src="docs/badge/csharp.png" height="30" alt="C#">
+<img src="docs/badge/ugui.png" height="30" alt="uGUI">
+<img src="docs/badge/addressables.png" height="30" alt="Addressables">
+<img src="docs/badge/unitask.png" height="30" alt="UniTask">
+<img src="docs/badge/steamworks.png" height="30" alt="Steamworks SDK">
+</td>
+</tr>
+<tr>
+<td><b>라이브&nbsp;서비스</b></td>
+<td>
+<img src="docs/badge/liveops.png" height="30" alt="라이브 운영·핫픽스 대응">
+<img src="docs/badge/locale.png" height="30" alt="다국어 현지화">
+<img src="docs/badge/gplay.png" height="30" alt="Google Play">
+<img src="docs/badge/steam.png" height="30" alt="Steam">
+<img src="docs/badge/stove.png" height="30" alt="Stove">
+</td>
+</tr>
+<tr>
+<td><b>기타&nbsp;경험</b></td>
+<td>
+<img src="docs/badge/cpp.png" height="30" alt="C++">
+<img src="docs/badge/unreal-engine.png" height="30" alt="Unreal Engine">
+<img src="docs/badge/sql.png" height="30" alt="SQL">
+<img src="docs/badge/win32.png" height="30" alt="Win32 API">
+</td>
+</tr>
+</table>
+</div>
 
 <p align="center"><a href="mailto:mdc0078@gmail.com">mdc0078@gmail.com</a> &nbsp;·&nbsp; <a href="https://onesside-world.tistory.com/">onesside-world 블로그</a></p>
 
-## 만든 것
+<h2 align="center">한눈에 보기</h2>
 
-그림을 누르면 직접 구현한 내용을 볼 수 있습니다.
-
-### 게임
+<h3 align="center">게임</h3>
 
 <table>
 <tr>
@@ -45,16 +62,18 @@
 </tr>
 </table>
 
-### 라이브러리와 프로젝트
+<h3 align="center">라이브러리와 프로젝트</h3>
 
+<div align="center">
 <table>
 <tr>
-<td width="33%" valign="top"><a href="https://github.com/madongchan/madongchan/blob/main/games/unicore.md"><img src="docs/top/unicore.png" width="266" alt="UniCore"></a><br><b><a href="https://github.com/madongchan/madongchan/blob/main/games/unicore.md">UniCore</a></b><br>Unity C# 라이브러리</td>
-<td width="33%" valign="top"><a href="https://github.com/madongchan/madongchan/blob/main/games/dx11.md"><img src="docs/top/dx11.png" width="266" alt="DirectX 11 배틀로얄 장면"></a><br><b><a href="https://github.com/madongchan/madongchan/blob/main/games/dx11.md">DirectX 11 배틀로얄 장면</a></b><br>컴퓨터 그래픽스 프로젝트</td>
+<td valign="top"><a href="https://github.com/madongchan/madongchan/blob/main/games/unicore.md"><img src="docs/top/unicore.png" width="256" alt="UniCore"></a><br><b><a href="https://github.com/madongchan/madongchan/blob/main/games/unicore.md">UniCore</a></b><br>Unity C# 라이브러리</td>
+<td valign="top"><a href="https://github.com/madongchan/madongchan/blob/main/games/dx11.md"><img src="docs/top/dx11.png" width="256" alt="DirectX 11 배틀로얄 장면"></a><br><b><a href="https://github.com/madongchan/madongchan/blob/main/games/dx11.md">DirectX 11 배틀로얄 장면</a></b><br>컴퓨터 그래픽스 프로젝트</td>
 </tr>
 </table>
+</div>
 
-### 공부
+<h3 align="center">공부</h3>
 
 <table>
 <tr>
@@ -64,7 +83,7 @@
 </tr>
 </table>
 
-## 경력
+<h2 align="center">경력</h2>
 
 ### 디테일게임즈 · 게임 클라이언트 개발
 
@@ -202,7 +221,7 @@
 </tr>
 </table>
 
-## 개인·팀 게임
+<h2 align="center">개인·팀 게임</h2>
 
 <table>
 <tr>
@@ -260,7 +279,7 @@
 </tr>
 </table>
 
-## 개인 프로젝트
+<h2 align="center">개인 프로젝트</h2>
 
 <table>
 <tr>
