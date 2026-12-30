@@ -1,11 +1,11 @@
-<img align="left" width="400" src="https://github.com/madongchan/madongchan/assets/63357336/b57da0f9-1dc7-4b45-b7ca-7112e56e2845" alt="DONGCHAN">
+<img align="left" width="440" src="https://github.com/madongchan/madongchan/assets/63357336/b57da0f9-1dc7-4b45-b7ca-7112e56e2845" alt="DONGCHAN">
 
-### 마동찬
+<h2>마동찬 &nbsp;<sup><sub>Ma Dong Chan</sub></sup></h2>
 
 **Unity 게임 클라이언트 개발자** · [mdc0078@gmail.com](mailto:mdc0078@gmail.com)
 
-게임 속 시스템과 UI, 팀이 함께 쓰는 개발 도구를 만듭니다.<br>
-지금은 [쪼꼬미즈 : 햄스테이](https://github.com/madongchan/madongchan/blob/main/games/hamstay.md)를 혼자 만들고 있습니다.
+> 게임 속 시스템과 UI, 팀이 함께 쓰는 개발 도구를 만듭니다.<br>
+> 지금은 [쪼꼬미즈 : 햄스테이](https://github.com/madongchan/madongchan/blob/main/games/hamstay.md)를 혼자 만들고 있습니다.
 
 <br clear="left">
 
