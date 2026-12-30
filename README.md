@@ -1,13 +1,22 @@
-<img align="left" width="440" src="https://github.com/madongchan/madongchan/assets/63357336/b57da0f9-1dc7-4b45-b7ca-7112e56e2845" alt="DONGCHAN">
+<img src="docs/top/banner.png" width="100%" alt="DONGCHAN">
 
-<h3>마동찬 &nbsp;Ma Dong Chan</h3>
+<h1 align="center">마동찬 Ma Dong Chan</h1>
 
-**Unity 게임 클라이언트 개발자** · [mdc0078@gmail.com](mailto:mdc0078@gmail.com)
+<p align="center">
+<b>Unity 게임 클라이언트 개발자</b><br>
+게임 속 시스템과 UI, 팀이 함께 쓰는 개발 도구를 만듭니다.<br>
+지금은 <a href="https://github.com/madongchan/madongchan/blob/main/games/hamstay.md">쪼꼬미즈 : 햄스테이</a>를 혼자 만들고 있습니다.
+</p>
 
-> 게임 속 시스템과 UI, 팀이 함께 쓰는 개발 도구를 만듭니다.<br>
-> 지금은 [쪼꼬미즈 : 햄스테이](https://github.com/madongchan/madongchan/blob/main/games/hamstay.md)를 혼자 만들고 있습니다.
+<p align="center">
+<img src="https://img.shields.io/badge/Unity-222c37?style=flat-square&logo=unity&logoColor=white" alt="Unity">
+<img src="https://img.shields.io/badge/C%23-68217a?style=flat-square" alt="C#">
+<img src="https://img.shields.io/badge/Unreal_Blueprint-0e1128?style=flat-square&logo=unrealengine&logoColor=white" alt="Unreal Blueprint">
+<img src="https://img.shields.io/badge/C++-00599c?style=flat-square&logo=cplusplus&logoColor=white" alt="C++">
+<img src="https://img.shields.io/badge/HLSL-2f6f4f?style=flat-square" alt="HLSL">
+</p>
 
-<br clear="left">
+<p align="center"><a href="mailto:mdc0078@gmail.com">mdc0078@gmail.com</a></p>
 
 ## 만든 것
 
