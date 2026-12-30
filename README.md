@@ -52,14 +52,14 @@
 <table>
 <tr><th colspan="3">게임</th></tr>
 <tr>
-<td width="33%" valign="top"><a href="https://github.com/madongchan/madongchan/blob/main/games/dps.md"><img src="docs/top/dps.png" width="100%" alt="DPS: 데스크탑 황혼 원정대"></a><br><b><a href="https://github.com/madongchan/madongchan/blob/main/games/dps.md">DPS: 데스크탑 황혼 원정대</a></b><br>Steam 출시<br>방치형 RPG</td>
-<td width="33%" valign="top"><a href="https://github.com/madongchan/madongchan/blob/main/games/tged.md"><img src="docs/top/tged.png" width="100%" alt="촤라락 디펜스"></a><br><b><a href="https://github.com/madongchan/madongchan/blob/main/games/tged.md">촤라락 디펜스</a></b><br>Android, iOS 출시<br>웹툰 원작 디펜스</td>
-<td width="33%" valign="top"><a href="https://github.com/madongchan/madongchan/blob/main/games/shambles.md"><img src="docs/top/shambles.png" width="100%" alt="샴블즈: 종말의 후손들"></a><br><b><a href="https://github.com/madongchan/madongchan/blob/main/games/shambles.md">샴블즈: 종말의 후손들</a></b><br>Steam, Google Play 출시<br>덱빌딩 로그라이크</td>
+<td width="33%" valign="top"><a href="https://github.com/madongchan/madongchan/blob/main/games/dps.md"><img src="docs/top/dps.png" width="100%" alt="DPS: 데스크탑 황혼 원정대"></a><br><b><a href="https://github.com/madongchan/madongchan/blob/main/games/dps.md">DPS: 데스크탑 황혼 원정대</a></b><br>회사 · Steam 출시<br>방치형 RPG</td>
+<td width="33%" valign="top"><a href="https://github.com/madongchan/madongchan/blob/main/games/tged.md"><img src="docs/top/tged.png" width="100%" alt="촤라락 디펜스"></a><br><b><a href="https://github.com/madongchan/madongchan/blob/main/games/tged.md">촤라락 디펜스</a></b><br>회사 · Android, iOS 출시<br>웹툰 원작 디펜스</td>
+<td width="33%" valign="top"><a href="https://github.com/madongchan/madongchan/blob/main/games/shambles.md"><img src="docs/top/shambles.png" width="100%" alt="샴블즈: 종말의 후손들"></a><br><b><a href="https://github.com/madongchan/madongchan/blob/main/games/shambles.md">샴블즈: 종말의 후손들</a></b><br>회사 · Steam, Google Play 출시<br>덱빌딩 로그라이크</td>
 </tr>
 <tr>
-<td width="33%" valign="top"><a href="https://github.com/madongchan/madongchan/blob/main/games/papa.md"><img src="docs/top/papa.png" width="100%" alt="We're Here, Papa"></a><br><b><a href="https://github.com/madongchan/madongchan/blob/main/games/papa.md">We're Here, Papa</a></b><br>Steam 출시<br>VR 공포 게임</td>
-<td width="33%" valign="top"><a href="https://github.com/madongchan/madongchan/blob/main/games/nametag.md"><img src="docs/top/nametag.png" width="100%" alt="이름표는 멈추지 않아!"></a><br><b><a href="https://github.com/madongchan/madongchan/blob/main/games/nametag.md">이름표는 멈추지 않아!</a></b><br>Google Play 출시<br>2D 플랫포머</td>
-<td width="33%" valign="top"><a href="https://github.com/madongchan/madongchan/blob/main/games/hamstay.md"><img src="docs/top/hamstay.png" width="100%" alt="쪼꼬미즈 : 햄스테이"></a><br><b><a href="https://github.com/madongchan/madongchan/blob/main/games/hamstay.md">쪼꼬미즈 : 햄스테이</a></b><br>개발 중, 웹 체험판 공개<br>하숙집 꾸미기 게임</td>
+<td width="33%" valign="top"><a href="https://github.com/madongchan/madongchan/blob/main/games/papa.md"><img src="docs/top/papa.png" width="100%" alt="We're Here, Papa"></a><br><b><a href="https://github.com/madongchan/madongchan/blob/main/games/papa.md">We're Here, Papa</a></b><br>회사 · Steam 출시<br>VR 공포 게임</td>
+<td width="33%" valign="top"><a href="https://github.com/madongchan/madongchan/blob/main/games/nametag.md"><img src="docs/top/nametag.png" width="100%" alt="이름표는 멈추지 않아!"></a><br><b><a href="https://github.com/madongchan/madongchan/blob/main/games/nametag.md">이름표는 멈추지 않아!</a></b><br>팀 · Google Play 출시<br>2D 플랫포머</td>
+<td width="33%" valign="top"><a href="https://github.com/madongchan/madongchan/blob/main/games/hamstay.md"><img src="docs/top/hamstay.png" width="100%" alt="쪼꼬미즈 : 햄스테이"></a><br><b><a href="https://github.com/madongchan/madongchan/blob/main/games/hamstay.md">쪼꼬미즈 : 햄스테이</a></b><br>개인 · 개발 중, 웹 체험판 공개<br>하숙집 꾸미기 게임</td>
 </tr>
 </table>
 
