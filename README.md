@@ -47,7 +47,7 @@
 
 <br>
 
-<h2><a name="overview" href="#overview"><img src="docs/tab/overview.png" height="42" alt="한눈에 보기"></a></h2>
+<h2 id="overview"><a href="#overview"><img src="docs/tab/overview.png" height="42" alt="한눈에 보기"></a></h2>
 
 <table>
 <tr><th colspan="3">게임</th></tr>
@@ -84,7 +84,7 @@
 
 <br>
 
-<h2><a name="career" href="#career"><img src="docs/tab/career.png" height="42" alt="경력"></a></h2>
+<h2 id="career"><a href="#career"><img src="docs/tab/career.png" height="42" alt="경력"></a></h2>
 
 ### 디테일게임즈 · 게임 클라이언트 개발
 
@@ -92,7 +92,7 @@
 
 <table>
 <tr>
-<td width="42%" valign="top"><a name="dps"></a><a href="https://github.com/madongchan/madongchan/blob/main/games/dps.md"><img src="docs/dps.gif" width="100%" alt="DPS: 데스크탑 황혼 원정대"></a>
+<td id="dps" width="42%" valign="top"><a href="https://github.com/madongchan/madongchan/blob/main/games/dps.md"><img src="docs/dps.gif" width="100%" alt="DPS: 데스크탑 황혼 원정대"></a>
 <h4><a href="https://github.com/madongchan/madongchan/blob/main/games/dps.md">DPS: 데스크탑 황혼 원정대</a></h4>
 <p>바탕화면에 띄워 두는 Steam 방치형 RPG</p>
 <p><b>기간</b> 2026.08 ~ 2026.11<br>
@@ -129,7 +129,7 @@
 </td>
 </tr>
 <tr>
-<td width="42%" valign="top"><a name="tged"></a><a href="https://github.com/madongchan/madongchan/blob/main/games/tged.md"><img src="docs/tged.gif" width="100%" alt="역대급 영지 설계사: 촤라락 디펜스"></a>
+<td id="tged" width="42%" valign="top"><a href="https://github.com/madongchan/madongchan/blob/main/games/tged.md"><img src="docs/tged.gif" width="100%" alt="역대급 영지 설계사: 촤라락 디펜스"></a>
 <h4><a href="https://github.com/madongchan/madongchan/blob/main/games/tged.md">역대급 영지 설계사: 촤라락 디펜스</a></h4>
 <p>웹툰 원작 모바일 디펜스</p>
 <p><b>기간</b> 2026.03 ~ 2026.08<br>
@@ -170,7 +170,7 @@
 
 <table>
 <tr>
-<td width="42%" valign="top"><a name="shambles"></a><a href="https://github.com/madongchan/madongchan/blob/main/games/shambles.md"><img src="docs/shambles.gif" width="100%" alt="샴블즈: 종말의 후손들"></a>
+<td id="shambles" width="42%" valign="top"><a href="https://github.com/madongchan/madongchan/blob/main/games/shambles.md"><img src="docs/shambles.gif" width="100%" alt="샴블즈: 종말의 후손들"></a>
 <h4><a href="https://github.com/madongchan/madongchan/blob/main/games/shambles.md">샴블즈: 종말의 후손들</a></h4>
 <p>PC·모바일 덱빌딩 로그라이크</p>
 <p><b>기간</b> 2024.01 ~ 2024.12<br>
@@ -196,7 +196,7 @@
 </td>
 </tr>
 <tr>
-<td width="42%" valign="top"><a name="papa"></a><a href="https://github.com/madongchan/madongchan/blob/main/games/papa.md"><img src="docs/papa.gif" width="100%" alt="We're Here, Papa"></a>
+<td id="papa" width="42%" valign="top"><a href="https://github.com/madongchan/madongchan/blob/main/games/papa.md"><img src="docs/papa.gif" width="100%" alt="We're Here, Papa"></a>
 <h4><a href="https://github.com/madongchan/madongchan/blob/main/games/papa.md">We're Here, Papa</a></h4>
 <p>하수도에서 귀신을 피해 탈출하는 Steam VR 공포 게임</p>
 <p><b>기간</b> 2023.07 ~ 2025.02 (입사 전후 팀 활동 포함)<br>
@@ -226,11 +226,11 @@
 
 <br>
 
-<h2><a name="games" href="#games"><img src="docs/tab/games.png" height="42" alt="개인·팀 게임"></a></h2>
+<h2 id="games"><a href="#games"><img src="docs/tab/games.png" height="42" alt="개인·팀 게임"></a></h2>
 
 <table>
 <tr>
-<td width="42%" valign="top"><a name="hamstay"></a><a href="https://github.com/madongchan/madongchan/blob/main/games/hamstay.md"><img src="docs/hamstay.gif" width="100%" alt="쪼꼬미즈 : 햄스테이"></a>
+<td id="hamstay" width="42%" valign="top"><a href="https://github.com/madongchan/madongchan/blob/main/games/hamstay.md"><img src="docs/hamstay.gif" width="100%" alt="쪼꼬미즈 : 햄스테이"></a>
 <h3><a href="https://github.com/madongchan/madongchan/blob/main/games/hamstay.md">쪼꼬미즈 : 햄스테이</a></h3>
 <p>하숙집을 꾸미고 동물 이웃과 사는 게임</p>
 <p><b>기간</b> 2026.12 ~ 진행 중<br>
@@ -257,7 +257,7 @@
 </td>
 </tr>
 <tr>
-<td width="42%" valign="top"><a name="nametag"></a><a href="https://github.com/madongchan/madongchan/blob/main/games/nametag.md"><img src="docs/nametag.gif" width="100%" alt="이름표는 멈추지 않아!"></a>
+<td id="nametag" width="42%" valign="top"><a href="https://github.com/madongchan/madongchan/blob/main/games/nametag.md"><img src="docs/nametag.gif" width="100%" alt="이름표는 멈추지 않아!"></a>
 <h3><a href="https://github.com/madongchan/madongchan/blob/main/games/nametag.md">이름표는 멈추지 않아!</a></h3>
 <p>이름표가 주인을 찾아가는 2D 플랫포머</p>
 <p><b>기간</b> 2021.09 ~ 2022.11<br>
@@ -286,11 +286,11 @@
 
 <br>
 
-<h2><a name="projects" href="#projects"><img src="docs/tab/projects.png" height="42" alt="개인 프로젝트"></a></h2>
+<h2 id="projects"><a href="#projects"><img src="docs/tab/projects.png" height="42" alt="개인 프로젝트"></a></h2>
 
 <table>
 <tr>
-<td width="42%" valign="top"><a name="unicore"></a><a href="https://github.com/madongchan/madongchan/blob/main/games/unicore.md"><img src="https://raw.githubusercontent.com/madongchan/UniCore/main/Documentation~/images/demo.gif" width="100%" alt="UniCore"></a>
+<td id="unicore" width="42%" valign="top"><a href="https://github.com/madongchan/madongchan/blob/main/games/unicore.md"><img src="https://raw.githubusercontent.com/madongchan/UniCore/main/Documentation~/images/demo.gif" width="100%" alt="UniCore"></a>
 <h3><a href="https://github.com/madongchan/madongchan/blob/main/games/unicore.md">UniCore</a></h3>
 <p>게임마다 다시 짜던 코드를 모은 Unity 라이브러리</p>
 <p><b>기간</b> 2026.12 ~ 진행 중<br>
@@ -317,7 +317,7 @@
 </td>
 </tr>
 <tr>
-<td width="42%" valign="top"><a name="dx11"></a><a href="https://github.com/madongchan/madongchan/blob/main/games/dx11.md"><img src="https://raw.githubusercontent.com/madongchan/computer-graphics/main/docs/collision.gif" width="100%" alt="DirectX 11 배틀로얄 장면"></a>
+<td id="dx11" width="42%" valign="top"><a href="https://github.com/madongchan/madongchan/blob/main/games/dx11.md"><img src="https://raw.githubusercontent.com/madongchan/computer-graphics/main/docs/collision.gif" width="100%" alt="DirectX 11 배틀로얄 장면"></a>
 <h3><a href="https://github.com/madongchan/madongchan/blob/main/games/dx11.md">DirectX 11 배틀로얄 장면</a></h3>
 <p>게임 엔진 없이 만든 3인칭 장면</p>
 <p><b>기간</b> 2025.03 ~ 2025.12<br>
