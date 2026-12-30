@@ -2,6 +2,8 @@
 
 [Steam 상점에서 보기](https://store.steampowered.com/app/5135440/)
 
+https://github.com/user-attachments/assets/757ec473-6bc1-4913-a2e7-8f904e306f23
+
 <img src="img/dps-map.png" width="100%" alt="데이터, 게임, 연결, 도구 네 묶음으로 본 DPS에서 만든 것">
 
 ## 1. 데이터
