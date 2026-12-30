@@ -22,7 +22,6 @@ Unity 게임 클라이언트 개발자입니다. 게임을 만들면서 되풀�
 <li>현재 언어 폰트만 불러와 <b>폰트 메모리 99% 감소</b> (러시아어 기준 326.1MB → 1.5MB)</li>
 </ul>
 <p><code>Unity</code> <code>C#</code> <code>Win32 API</code> <code>Steamworks</code></p>
-<p><a href="https://github.com/madongchan/madongchan/blob/main/games/dps.md">자세히 보기</a></p>
 </td>
 </tr>
 <tr>
@@ -36,7 +35,6 @@ Unity 게임 클라이언트 개발자입니다. 게임을 만들면서 되풀�
 <li>랭킹을 탭별로 불러오고 캐싱해 <b>이미 본 탭의 서버 호출 제거</b> (2회 → 0회)</li>
 </ul>
 <p><code>Unity</code> <code>C#</code> <code>Addressables</code></p>
-<p><a href="https://github.com/madongchan/madongchan/blob/main/games/tged.md">자세히 보기</a></p>
 </td>
 </tr>
 </table>
@@ -56,7 +54,6 @@ Unity 게임 클라이언트 개발자입니다. 게임을 만들면서 되풀�
 <li>난이도 시스템과 보스 렉스 구현, 플레이 데이터 5종 수집</li>
 </ul>
 <p><code>Unity</code> <code>C#</code> <code>SQLite</code></p>
-<p><a href="https://github.com/madongchan/madongchan/blob/main/games/shambles.md">자세히 보기</a></p>
 </td>
 </tr>
 <tr>
@@ -69,7 +66,6 @@ Unity 게임 클라이언트 개발자입니다. 게임을 만들면서 되풀�
 <li>VR 상호작용과 13개 언어 현지화 구현</li>
 </ul>
 <p><code>Unreal Engine</code> <code>C++</code></p>
-<p><a href="https://github.com/madongchan/madongchan/blob/main/games/papa.md">자세히 보기</a></p>
 </td>
 </tr>
 </table>
@@ -78,55 +74,51 @@ Unity 게임 클라이언트 개발자입니다. 게임을 만들면서 되풀�
 
 <table>
 <tr>
-<td width="46%"><a href="https://github.com/madongchan/hamster-house"><img src="https://raw.githubusercontent.com/madongchan/hamster-house/main/docs/screens.jpg" width="100%" alt="쪼꼬미즈 : 햄스테이"></a></td>
+<td width="46%"><a href="https://github.com/madongchan/madongchan/blob/main/games/hamstay.md"><img src="https://raw.githubusercontent.com/madongchan/hamster-house/main/docs/screens.jpg" width="100%" alt="쪼꼬미즈 : 햄스테이"></a></td>
 <td>
-<h3><a href="https://github.com/madongchan/hamster-house">쪼꼬미즈 : 햄스테이</a></h3>
+<h3><a href="https://github.com/madongchan/madongchan/blob/main/games/hamstay.md">쪼꼬미즈 : 햄스테이</a></h3>
 <p>햄스터가 빈방을 꾸미고 동물 이웃과 사는 게임. 1인 개발, 진행 중.</p>
 <ul>
 <li><a href="https://madongchan.github.io/hamster-house/">브라우저에서 바로 해 보기</a></li>
 <li>성격 질문에 답한 대로 햄스터의 행동이 달라집니다</li>
 </ul>
 <p><code>Unity</code> <code>C#</code></p>
-<p><a href="https://github.com/madongchan/madongchan/blob/main/games/hamstay.md">자세히 보기</a></p>
 </td>
 </tr>
 <tr>
-<td width="46%"><a href="https://github.com/madongchan/UniCore"><img src="https://raw.githubusercontent.com/madongchan/UniCore/main/Documentation~/images/demo.gif" width="100%" alt="UniCore"></a></td>
+<td width="46%"><a href="https://github.com/madongchan/madongchan/blob/main/games/unicore.md"><img src="https://raw.githubusercontent.com/madongchan/UniCore/main/Documentation~/images/demo.gif" width="100%" alt="UniCore"></a></td>
 <td>
-<h3><a href="https://github.com/madongchan/UniCore">UniCore</a></h3>
+<h3><a href="https://github.com/madongchan/madongchan/blob/main/games/unicore.md">UniCore</a></h3>
 <p>게임마다 다시 짜던 저장, 화면, UI, 소리 코드를 모은 Unity 라이브러리.</p>
 <ul>
 <li>저장 파일이 깨지면 백업으로 되살립니다</li>
 <li>햄스테이에서 실제로 쓰면서 고칩니다</li>
 </ul>
 <p><code>C#</code> <code>Unity 6</code></p>
-<p><a href="https://github.com/madongchan/madongchan/blob/main/games/unicore.md">자세히 보기</a></p>
 </td>
 </tr>
 <tr>
-<td width="46%"><a href="https://github.com/madongchan/computer-graphics"><img src="https://raw.githubusercontent.com/madongchan/computer-graphics/main/docs/collision.gif" width="100%" alt="DirectX 11 배틀로얄 장면"></a></td>
+<td width="46%"><a href="https://github.com/madongchan/madongchan/blob/main/games/dx11.md"><img src="https://raw.githubusercontent.com/madongchan/computer-graphics/main/docs/collision.gif" width="100%" alt="DirectX 11 배틀로얄 장면"></a></td>
 <td>
-<h3><a href="https://github.com/madongchan/computer-graphics">DirectX 11 배틀로얄 장면</a></h3>
+<h3><a href="https://github.com/madongchan/madongchan/blob/main/games/dx11.md">DirectX 11 배틀로얄 장면</a></h3>
 <p>게임 엔진 없이 만든 3인칭 장면. 학교 과제, 개인.</p>
 <ul>
 <li>벽을 따라 미끄러지는 AABB 충돌</li>
 <li>노멀 매핑, 퐁 조명, 점 조명을 HLSL로 구현</li>
 </ul>
 <p><code>C++</code> <code>DirectX 11</code> <code>HLSL</code></p>
-<p><a href="https://github.com/madongchan/madongchan/blob/main/games/dx11.md">자세히 보기</a></p>
 </td>
 </tr>
 <tr>
 <td width="46%"><a href="https://github.com/madongchan/madongchan/blob/main/games/nametag.md"><img src="docs/nametag.jpg" width="100%" alt="이름표는 멈추지 않아!"></a></td>
 <td>
-<h3><a href="https://github.com/madongchan/NameTagGame">이름표는 멈추지 않아!</a></h3>
+<h3><a href="https://github.com/madongchan/madongchan/blob/main/games/nametag.md">이름표는 멈추지 않아!</a></h3>
 <p>Google Play에 출시한 2D 플랫포머. 6인 팀의 팀장과 클라이언트 개발.</p>
 <ul>
 <li>네 가지로 변신하는 주인공과 보스 둘을 구현</li>
 <li>2022 홍익대 공모전 우수상</li>
 </ul>
 <p><code>Unity</code> <code>C#</code></p>
-<p><a href="https://github.com/madongchan/madongchan/blob/main/games/nametag.md">자세히 보기</a></p>
 </td>
 </tr>
 </table>
