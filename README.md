@@ -11,7 +11,7 @@
 <div align="center">
 <table>
 <tr>
-<td><b>주력</b></td>
+<td><b>주&#8288;력</b></td>
 <td>
 <img src="docs/badge/unity.png" height="30" alt="Unity">
 <img src="docs/badge/csharp.png" height="30" alt="C#">
@@ -22,7 +22,7 @@
 </td>
 </tr>
 <tr>
-<td><b>라이브&nbsp;서비스</b></td>
+<td><b>라&#8288;이&#8288;브 서&#8288;비&#8288;스</b></td>
 <td>
 <img src="docs/badge/liveops.png" height="30" alt="라이브 운영·핫픽스 대응">
 <img src="docs/badge/locale.png" height="30" alt="다국어 현지화">
@@ -32,7 +32,7 @@
 </td>
 </tr>
 <tr>
-<td><b>기타&nbsp;경험</b></td>
+<td><b>기&#8288;타 경&#8288;험</b></td>
 <td>
 <img src="docs/badge/cpp.png" height="30" alt="C++">
 <img src="docs/badge/unreal-engine.png" height="30" alt="Unreal Engine">
