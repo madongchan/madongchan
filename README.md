@@ -8,6 +8,8 @@
 지금은 <a href="https://github.com/madongchan/madongchan/blob/main/games/hamstay.md">쪼꼬미즈 : 햄스테이</a>를 혼자 만들고 있습니다.
 </p>
 
+<p align="center"><a href="mailto:mdc0078@gmail.com">mdc0078@gmail.com</a> &nbsp;·&nbsp; <a href="https://onesside-world.tistory.com/">onesside-world 블로그</a></p>
+
 <div align="center">
 <table>
 <tr>
@@ -43,13 +45,12 @@
 </table>
 </div>
 
-<p align="center"><a href="mailto:mdc0078@gmail.com">mdc0078@gmail.com</a> &nbsp;·&nbsp; <a href="https://onesside-world.tistory.com/">onesside-world 블로그</a></p>
+<br>
 
-<h2 align="center">한눈에 보기</h2>
-
-<h3 align="center">게임</h3>
+<h2><img src="docs/tab/overview.png" height="42" alt="한눈에 보기"></h2>
 
 <table>
+<tr><th colspan="3">게임</th></tr>
 <tr>
 <td width="33%" valign="top"><a href="https://github.com/madongchan/madongchan/blob/main/games/dps.md"><img src="docs/top/dps.png" width="100%" alt="DPS: 데스크탑 황혼 원정대"></a><br><b><a href="https://github.com/madongchan/madongchan/blob/main/games/dps.md">DPS: 데스크탑 황혼 원정대</a></b><br>Steam 출시<br>방치형 RPG</td>
 <td width="33%" valign="top"><a href="https://github.com/madongchan/madongchan/blob/main/games/tged.md"><img src="docs/top/tged.png" width="100%" alt="촤라락 디펜스"></a><br><b><a href="https://github.com/madongchan/madongchan/blob/main/games/tged.md">촤라락 디펜스</a></b><br>Android, iOS 출시<br>웹툰 원작 디펜스</td>
@@ -62,10 +63,9 @@
 </tr>
 </table>
 
-<h3 align="center">라이브러리와 프로젝트</h3>
-
 <div align="center">
 <table>
+<tr><th colspan="2">라이브러리와 프로젝트</th></tr>
 <tr>
 <td valign="top"><a href="https://github.com/madongchan/madongchan/blob/main/games/unicore.md"><img src="docs/top/unicore.png" width="256" alt="UniCore"></a><br><b><a href="https://github.com/madongchan/madongchan/blob/main/games/unicore.md">UniCore</a></b><br>Unity C# 라이브러리</td>
 <td valign="top"><a href="https://github.com/madongchan/madongchan/blob/main/games/dx11.md"><img src="docs/top/dx11.png" width="256" alt="DirectX 11 배틀로얄 장면"></a><br><b><a href="https://github.com/madongchan/madongchan/blob/main/games/dx11.md">DirectX 11 배틀로얄 장면</a></b><br>컴퓨터 그래픽스 프로젝트</td>
@@ -73,9 +73,8 @@
 </table>
 </div>
 
-<h3 align="center">공부</h3>
-
 <table>
+<tr><th colspan="3">공부</th></tr>
 <tr>
 <td width="33%" valign="top"><a href="https://onesside-world.tistory.com/"><img src="docs/top/blog.png" width="100%" alt="onesside-world 블로그"></a><br><b><a href="https://onesside-world.tistory.com/">onesside-world 블로그</a></b><br>프로그래밍을 공부하며 정리한 글</td>
 <td width="33%" valign="top"><a href="https://github.com/madongchan/Unity-Practice"><img src="docs/top/unity.png" width="100%" alt="Unity-Practice"></a><br><b><a href="https://github.com/madongchan/Unity-Practice">Unity-Practice</a></b><br>멀티플레이와 디자인 패턴 예제</td>
@@ -83,7 +82,9 @@
 </tr>
 </table>
 
-<h2 align="center">경력</h2>
+<br>
+
+<h2><img src="docs/tab/career.png" height="42" alt="경력"></h2>
 
 ### 디테일게임즈 · 게임 클라이언트 개발
 
@@ -161,6 +162,8 @@
 </tr>
 </table>
 
+<br>
+
 ### 익스릭스 · 게임 클라이언트 개발
 
 2024.01 ~ 2024.12
@@ -221,7 +224,9 @@
 </tr>
 </table>
 
-<h2 align="center">개인·팀 게임</h2>
+<br>
+
+<h2><img src="docs/tab/games.png" height="42" alt="개인·팀 게임"></h2>
 
 <table>
 <tr>
@@ -279,7 +284,9 @@
 </tr>
 </table>
 
-<h2 align="center">개인 프로젝트</h2>
+<br>
+
+<h2><img src="docs/tab/projects.png" height="42" alt="개인 프로젝트"></h2>
 
 <table>
 <tr>
