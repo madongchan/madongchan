@@ -1,20 +1,23 @@
 ![banner](https://github.com/madongchan/madongchan/assets/63357336/b57da0f9-1dc7-4b45-b7ca-7112e56e2845)
 
-## Nice to meet you! 👋
-👋 Hello, I'm MaDongChan, Game Client developer from South Korea.
+# 마동찬
 
-🚀 I am creating a blog where I discuss and study topics such as C++, C#, Unity game engine, coding tips, and everyday stories. If you are interested, please come and visit..
-[my dev blog](https://onesside-world.tistory.com/)
+Unity 게임 클라이언트 개발자입니다.
 
-### Skills
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![C#](https://img.shields.io/badge/-C%23-brightgreen?style=for-the-badge&logo=c-sharp&logoColor=white)
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![Unity](https://img.shields.io/badge/Unity-000000?style=for-the-badge&logo=unity&logoColor=white)
-![Unreal](https://img.shields.io/badge/Unreal%20Engine-313131?style=for-the-badge&logo=unrealengine&logoColor=white)
-![DirectX](https://img.shields.io/badge/DirectX-5C2D91?style=for-the-badge&logo=directx&logoColor=white)
-![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+## 대표 작업
 
-![](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=madongchan&theme=github_dark)
+| 이름 | 무엇인지 | 기술 |
+| --- | --- | --- |
+| [UniCore](https://github.com/madongchan/UniCore) | 게임을 만들 때마다 다시 짜던 저장, 시간, 화면, UI, 소리 코드를 모은 Unity 라이브러리 | C#, Unity 6 |
+| [쪼꼬미즈: 햄스테이](https://madongchan.github.io/hamster-house/) | 햄스터가 빈방을 꾸미고 동물 이웃과 사는 게임. 개인 개발, 브라우저에서 바로 해 보는 웹 체험판 | Unity |
+| [Graphics Pipeline Project](https://github.com/madongchan/computer-graphics) | 배틀로얄 3D 씬. 학교 과제 | C++, DirectX 11 |
+| [Unity-Practice](https://github.com/madongchan/Unity-Practice) | 좀비 멀티플레이 예제의 조작 변경과 디자인 패턴 정리 | C#, Unity |
+| [Algorithm-Practice](https://github.com/madongchan/Algorithm-Practice) | CodinGame, 백준, LeetCode 풀이와 설명 | C#, C++, Python |
 
+## 기술
+
+C#, Unity, C++, DirectX 11, Python, Git
+
+## 블로그
+
+[onesside-world.tistory.com](https://onesside-world.tistory.com/)
