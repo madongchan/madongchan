@@ -1,13 +1,13 @@
-![banner](https://github.com/madongchan/madongchan/assets/63357336/b57da0f9-1dc7-4b45-b7ca-7112e56e2845)
+<img align="left" width="400" src="https://github.com/madongchan/madongchan/assets/63357336/b57da0f9-1dc7-4b45-b7ca-7112e56e2845" alt="DONGCHAN">
 
-# 마동찬
+### 마동찬
 
-Steam과 모바일 게임의 출시와 라이브 운영을 경험한 Unity 게임 클라이언트 개발자입니다. 게임마다 다시 짜던 코드는 [UniCore](https://github.com/madongchan/UniCore)로 묶어 공개했습니다.
+**Unity 게임 클라이언트 개발자** · [mdc0078@gmail.com](mailto:mdc0078@gmail.com)
 
-<!-- top -->
-<p>
-<a href="mailto:mdc0078@gmail.com"><img src="docs/top/k-mail.png" width="32%" alt="메일 mdc0078@gmail.com"></a>
-</p>
+게임 속 시스템과 UI, 팀이 함께 쓰는 개발 도구를 만듭니다.<br>
+지금은 [쪼꼬미즈 : 햄스테이](https://github.com/madongchan/madongchan/blob/main/games/hamstay.md)를 혼자 만들고 있습니다.
+
+<br clear="left">
 
 ## 만든 것
 
