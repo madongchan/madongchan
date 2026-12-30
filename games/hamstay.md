@@ -53,7 +53,7 @@ https://github.com/user-attachments/assets/0d75eed1-43b5-487f-a3e9-fcc0d2c40825
 
 | 클래스 | 하는 일 |
 |:--|:--|
-| `CafeFlow` | 손님이 오고 놀이를 거쳐 톨을 저장하기까지 진행 |
+| `CafeFlow` | 손님이 오고 놀이를 거쳐 번 돈(톨)을 저장하기까지 진행 |
 | `CafeGame` | 놀이가 채워야 하는 시작, 입력, 진행, 그리기 |
 | `CafeTask` | 지금 할 손동작을 같은 자리의 팻말로 알림 |
 | `CafeStage` | 놀이가 함께 쓰는 도트 그리기 판 |
@@ -79,7 +79,7 @@ https://github.com/user-attachments/assets/0d75eed1-43b5-487f-a3e9-fcc0d2c40825
 
 ## 3. 저장
 
-### 저장 지키기와 옮기기
+### 저장 보호와 기기 변경
 
 <img src="img/hamstay-save.png" width="100%" alt="저장이 망가졌을 때, 더 새 버전일 때, 읽지 못했을 때 뜨는 창">
 

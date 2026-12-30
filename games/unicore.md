@@ -24,7 +24,7 @@
 
 </details>
 
-### 시간이 지나면 차는 값
+### 하트 충전
 
 <img src="img/unicore-time.png" width="100%" alt="꺼 둔 시간만큼 하트가 차는 흐름">
 
@@ -57,7 +57,7 @@
 
 </details>
 
-### 화면 덮기
+### 화면 전환
 
 <img src="img/unicore-cover-screen.png" width="100%" alt="화면을 덮고 일을 한 뒤 다시 여는 흐름">
 
@@ -73,7 +73,7 @@
 
 </details>
 
-## 3. 반복 부품
+## 3. 오브젝트 풀과 소리
 
 ### 오브젝트 풀
 

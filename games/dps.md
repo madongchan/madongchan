@@ -8,11 +8,11 @@ https://github.com/user-attachments/assets/757ec473-6bc1-4913-a2e7-8f904e306f23
 
 ## 1. 데이터
 
-### 표
+### 데이터 테이블
 
 <img src="img/dps-table.png" width="100%" alt="구글 시트의 표를 DataManager가 읽어 두고 번호로 찾아 게임에 쓰는 흐름">
 
-아이템, 장비, 공방, 상자, DLC, 업적 등 표 22개를 더했습니다.
+시트에서 수치를 고치면 코드를 바꾸지 않아도 게임에 반영됩니다. 이런 테이블 22종을 만들었습니다.
 
 <details><summary>클래스 보기</summary>
 
@@ -46,7 +46,7 @@ https://github.com/user-attachments/assets/757ec473-6bc1-4913-a2e7-8f904e306f23
 
 <img src="img/dps-font.png" width="100%" alt="언어를 고르면 그 언어의 폰트만 불러오고 이전 폰트를 메모리에서 놓는 흐름">
 
-꺼져 있는 글자가 이전 폰트를 쥐고 있어, 그 연결까지 끊습니다.
+16개 언어의 폰트가 모두 올라오던 것을 바꿔 326.1MB를 1.5MB로 줄였습니다. (러시아어 기준)
 
 <details><summary>클래스 보기</summary>
 
@@ -112,7 +112,7 @@ https://github.com/user-attachments/assets/757ec473-6bc1-4913-a2e7-8f904e306f23
 
 </details>
 
-### 화면 부품
+### 공용 UI
 
 <img src="img/dps-ui.png" width="100%" alt="입은 장비와 능력치를 비교하는 툴팁">
 
