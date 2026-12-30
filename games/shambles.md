@@ -88,7 +88,7 @@
 
 ### 플레이 데이터
 
-유저가 어디서 많이 그만두는지 알아보려고, 고른 지역과 도달한 엔딩 등 다섯 가지 기록을 Unity Analytics로 모았습니다.
+유저가 고른 지역, 도달한 엔딩, 게임을 끝낸 지점 등 다섯 가지 기록을 Unity Analytics로 보냅니다.
 
 <img src="img/sh-data.png" width="100%" alt="지역 선택, 이벤트, 엔딩 기록을 수집 설정을 확인한 뒤 Unity Analytics로 보내는 흐름">
 

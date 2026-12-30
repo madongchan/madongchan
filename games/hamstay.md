@@ -89,7 +89,7 @@ https://github.com/user-attachments/assets/0d75eed1-43b5-487f-a3e9-fcc0d2c40825
 
 ### 저장 보호와 기기 변경
 
-저장 파일에 문제가 생기면 원래 파일을 남겨 두고, 무엇이 문제인지 알려 줍니다.
+저장 파일을 읽지 못하면 새 파일로 덮어쓰지 않고 이유를 알려 줍니다.
 
 <img src="img/hamstay-save.png" width="100%" alt="저장이 망가졌을 때, 더 새 버전일 때, 읽지 못했을 때 뜨는 창">
 

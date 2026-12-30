@@ -4,13 +4,32 @@
 
 Steam과 모바일 게임의 출시와 라이브 운영을 경험한 Unity 게임 클라이언트 개발자입니다. 게임마다 다시 짜던 코드는 [UniCore](https://github.com/madongchan/UniCore)로 묶어 공개했습니다.
 
-| | |
-|:--|:--|
-| **연락처** | [mdc0078@gmail.com](mailto:mdc0078@gmail.com) |
-| **블로그** | [onesside-world.tistory.com](https://onesside-world.tistory.com/) |
-| **출시한 게임** | [DPS](https://github.com/madongchan/madongchan/blob/main/games/dps.md) · [촤라락 디펜스](https://github.com/madongchan/madongchan/blob/main/games/tged.md) · [샴블즈](https://github.com/madongchan/madongchan/blob/main/games/shambles.md) · [We're Here, Papa](https://github.com/madongchan/madongchan/blob/main/games/papa.md) · [이름표는 멈추지 않아!](https://github.com/madongchan/madongchan/blob/main/games/nametag.md) |
-| **개인 작업** | [쪼꼬미즈](https://github.com/madongchan/madongchan/blob/main/games/hamstay.md) · [UniCore](https://github.com/madongchan/madongchan/blob/main/games/unicore.md) · [DirectX 11](https://github.com/madongchan/madongchan/blob/main/games/dx11.md) |
-| **공부 기록** | [Unity-Practice](https://github.com/madongchan/Unity-Practice) 멀티플레이와 디자인 패턴 · [Algorithm-Practice](https://github.com/madongchan/Algorithm-Practice) 알고리즘 풀이 |
+<!-- top -->
+<p align="center">
+<a href="mailto:mdc0078@gmail.com"><img src="docs/top/k-mail.png" width="24%" alt="메일 mdc0078@gmail.com"></a>
+<a href="https://onesside-world.tistory.com/"><img src="docs/top/k-blog.png" width="24%" alt="공부한 글 onesside-world 블로그"></a>
+<a href="https://github.com/madongchan/Unity-Practice"><img src="docs/top/k-unity.png" width="24%" alt="Unity 연습 코드 멀티플레이, 디자인 패턴"></a>
+<a href="https://github.com/madongchan/Algorithm-Practice"><img src="docs/top/k-algo.png" width="24%" alt="알고리즘 풀이 48문제"></a>
+</p>
+
+## 만든 게임과 코드
+
+그림을 누르면 직접 만든 시스템을 그림으로 볼 수 있습니다.
+
+<table>
+<tr>
+<td width="25%" valign="top"><a href="https://github.com/madongchan/madongchan/blob/main/games/dps.md"><img src="docs/top/dps.png" width="100%" alt="DPS: 데스크탑 황혼 원정대"></a><br><b><a href="https://github.com/madongchan/madongchan/blob/main/games/dps.md">DPS: 데스크탑 황혼 원정대</a></b><br>Steam 출시<br>방치형 RPG</td>
+<td width="25%" valign="top"><a href="https://github.com/madongchan/madongchan/blob/main/games/tged.md"><img src="docs/top/tged.png" width="100%" alt="촤라락 디펜스"></a><br><b><a href="https://github.com/madongchan/madongchan/blob/main/games/tged.md">촤라락 디펜스</a></b><br>Android, iOS 출시<br>모바일 디펜스</td>
+<td width="25%" valign="top"><a href="https://github.com/madongchan/madongchan/blob/main/games/shambles.md"><img src="docs/top/shambles.png" width="100%" alt="샴블즈"></a><br><b><a href="https://github.com/madongchan/madongchan/blob/main/games/shambles.md">샴블즈</a></b><br>Steam, Google Play 출시<br>덱빌딩 로그라이크</td>
+<td width="25%" valign="top"><a href="https://github.com/madongchan/madongchan/blob/main/games/papa.md"><img src="docs/top/papa.png" width="100%" alt="We're Here, Papa"></a><br><b><a href="https://github.com/madongchan/madongchan/blob/main/games/papa.md">We're Here, Papa</a></b><br>Steam 출시<br>VR 공포 게임</td>
+</tr>
+<tr>
+<td width="25%" valign="top"><a href="https://github.com/madongchan/madongchan/blob/main/games/nametag.md"><img src="docs/top/nametag.png" width="100%" alt="이름표는 멈추지 않아!"></a><br><b><a href="https://github.com/madongchan/madongchan/blob/main/games/nametag.md">이름표는 멈추지 않아!</a></b><br>Google Play 출시<br>2D 플랫포머</td>
+<td width="25%" valign="top"><a href="https://github.com/madongchan/madongchan/blob/main/games/hamstay.md"><img src="docs/top/hamstay.png" width="100%" alt="쪼꼬미즈 : 햄스테이"></a><br><b><a href="https://github.com/madongchan/madongchan/blob/main/games/hamstay.md">쪼꼬미즈 : 햄스테이</a></b><br>혼자 개발 중<br>하숙집 꾸미기 게임</td>
+<td width="25%" valign="top"><a href="https://github.com/madongchan/madongchan/blob/main/games/unicore.md"><img src="docs/top/unicore.png" width="100%" alt="UniCore"></a><br><b><a href="https://github.com/madongchan/madongchan/blob/main/games/unicore.md">UniCore</a></b><br>코드 공개<br>Unity 라이브러리</td>
+<td width="25%" valign="top"><a href="https://github.com/madongchan/madongchan/blob/main/games/dx11.md"><img src="docs/top/dx11.png" width="100%" alt="DirectX 11 배틀로얄 장면"></a><br><b><a href="https://github.com/madongchan/madongchan/blob/main/games/dx11.md">DirectX 11 배틀로얄 장면</a></b><br>학교 과제<br>엔진 없이 만든 3D 장면</td>
+</tr>
+</table>
 
 ## 경력
 
@@ -29,27 +48,30 @@ Steam과 모바일 게임의 출시와 라이브 운영을 경험한 Unity 게�
 <p><code>Unity</code> <code>C#</code> <code>Win32 API</code> <code>Steamworks</code></p>
 </td>
 <td valign="top">
+<h4>게임 기능</h4>
+<ul>
+<li><b>아이템 시스템</b><br>가방, 장비, 창고, 공방, 무역에서 아이템을 다룹니다. <code>ItemEntity</code>가 아이템 하나의 종류, 개수, 잠금, 박은 보석을 담고, <code>BaseItemManager</code>가 넣기, 빼기, 합치기, 정렬을 맡습니다. 다섯 곳은 이 클래스를 상속해 각자의 규칙만 더합니다.</li>
+<li><b>공방</b><br>아이템을 합성, 분해, 제작, 제련하는 곳입니다. 재료 올리기와 실행 순서는 <code>CubeBasePopupView</code>에 한 번만 만들고, 네 기능이 재료 규칙만 바꿔 씁니다. 공방을 닫아도 계속되는 자동 합성도 있습니다.</li>
+<li><b>상자와 뽑기</b><br>전투에서 얻은 상자를 모아 한 번에 여는 <code>DropManager</code>와, 합성, 제작, 상자가 함께 쓰는 뽑기 <code>RollBag</code>을 만들었습니다.</li>
+<li><b>바탕화면 위의 게임 창</b><br>다른 일을 하면서 바탕화면에 띄워 두는 게임입니다. Windows가 제공하는 Win32 API로 투명한 배경, 빈 곳을 누르면 뒤 프로그램이 클릭되는 기능, 모니터별 화면 배율, 트레이 메뉴를 구현했습니다.</li>
+<li><b>공용 UI</b><br>장비를 비교하는 설명 창, 지금 쓸 수 있는 단축키 안내, 보이는 줄만 만들어 쓰는 기록 목록, 확인 창, 튜토리얼을 만들었습니다.</li>
+</ul>
 <h4>데이터와 언어</h4>
 <ul>
-<li><b>데이터 테이블 22종</b><br>아이템 정보나 제작 재료 같은 값을 코드에 적으면, 숫자 하나를 바꿀 때도 개발자가 코드를 고쳐야 합니다. 이런 값을 구글 스프레드시트에 적어 두고 게임이 읽어 쓰도록 표 22종을 만들었습니다.</li>
-<li><b>16개 언어 현지화 도구</b><br>번역한 문장도 구글 스프레드시트로 관리합니다. 번역이 바뀌면 Unity 프로젝트에 다시 옮겨야 했는데, 바뀐 문장을 찾아 16개 언어에 자동으로 반영하는 도구를 만들었습니다.</li>
-<li><b>폰트 메모리 99% 감소</b><br>전에는 러시아어로 플레이해도 16개 언어의 폰트가 모두 메모리에 올라왔습니다. 지금 쓰는 언어의 폰트만 불러오게 바꿔, 러시아어 기준 326.1MB가 1.5MB로 줄었습니다.</li>
-</ul>
-<h4>게임</h4>
-<ul>
-<li><b>아이템 시스템</b><br>가방, 장비, 창고 등 아이템을 담는 곳이 다섯 군데입니다. 넣기, 빼기, 합치기, 정렬은 부모 클래스에 한 번만 구현하고 다섯 곳이 상속받습니다. 그래서 한 번 고치면 모든 곳에 적용됩니다.</li>
-<li><b>자동 합성</b><br>아이템 여러 개를 합쳐 더 좋은 아이템을 만드는 기능입니다. 전에는 합성 창을 닫으면 멈췄습니다. 합성 로직을 화면 코드에서 분리해, 창을 닫고 전투를 보는 동안에도 계속되게 했습니다.</li>
-<li><b>바탕화면 위의 게임 창</b><br>다른 일을 하면서 바탕화면에 띄워 두는 게임입니다. Windows가 제공하는 Win32 API로 게임 배경을 투명하게 만들고, 빈 곳을 클릭하면 뒤에 있는 프로그램이 클릭되게 했습니다.</li>
+<li><b>데이터 테이블 22종</b><br>아이템, 공방, 상자, 업적 등의 정보를 구글 스프레드시트에 적고 게임이 읽어 씁니다. 게임을 시작할 때 <code>DataManager</code>가 표를 모두 불러오고, 다른 코드는 번호로 필요한 줄을 찾습니다.</li>
+<li><b>16개 언어 번역 동기화</b><br>번역도 구글 스프레드시트로 관리합니다. 시트를 새로 받으면 Unity의 번역 표에 문장을 추가하고, 고치고, 지우는 일을 <code>LocalizationSyncBase</code>가 자동으로 합니다.</li>
+<li><b>번역 글자 컴포넌트</b><br>UI 글자에 <code>AutoLocalizedText</code>를 붙이면 목록에서 문장을 검색해 고를 수 있습니다. 유저가 언어를 바꾸면 글자와 폰트가 함께 바뀌고, 폰트는 지금 언어의 것만 불러옵니다.</li>
 </ul>
 <h4>서버와 Steam</h4>
 <ul>
-<li><b>서버 동기화 (팀원과 공동)</b><br>유저가 아이템을 옮기면 서버의 답을 기다리지 않고 화면에 바로 보여 줍니다. 서버가 거절하면 원래 자리로 되돌리고(롤백), 서버에 보내기 전에 게임이 꺼지면 남겨 두었다가 다음 접속 때 보냅니다.</li>
-<li><b>Steam 연동</b><br>Steam 로그인과 업적, 유료 추가 컨텐츠(DLC), 유저끼리 아이템을 사고파는 장터를 게임에 연결했습니다. DLC를 사면 게임을 다시 켜지 않아도 바로 열립니다.</li>
+<li><b>서버 동기화 (팀원과 공동)</b><br>유저의 조작을 화면에 먼저 보여 주고, <code>SyncManager</code>가 모아서 서버에 보냅니다. 서버가 거절하면 아이템을 원래 자리로 되돌립니다(롤백).</li>
+<li><b>Steam 연동</b><br>Steam 로그인, 업적, 유료 추가 컨텐츠(DLC), 유저끼리 아이템을 사고파는 장터를 게임에 연결했습니다.</li>
 </ul>
-<h4>출시와 운영</h4>
+<h4>개발 도구와 배포</h4>
 <ul>
-<li><b>저장 파일 보호</b><br>업데이트로 저장 파일의 구조가 바뀌면 기존 유저의 진행 기록을 읽지 못할 수 있습니다. 구조가 바뀌었는데 그 변경을 기록해 두지 않으면 빌드를 멈추는 검사를 만들어, 배포하기 전에 알아차리게 했습니다.</li>
-<li><b>출시 뒤 업데이트</b><br>버그 수정과 개선을 담은 업데이트를 여섯 번 빌드해 Steam에 배포했습니다.</li>
+<li><b>저장 형식 검사</b><br>저장 파일의 구조를 지난 출시 버전과 비교하는 에디터 창입니다. 기록하지 않은 변경이 있으면 빌드를 멈추고, 옛 저장을 새 구조로 바꾸는 코드의 틀을 만들어 줍니다.</li>
+<li><b>전투 시뮬레이션</b><br>전투를 자동으로 여러 판 돌려 성공률과 자주 지는 스테이지를 보여 줍니다. Unity 에디터 네 개가 나눠 실행합니다.</li>
+<li><b>Steam 배포</b><br>출시 뒤 업데이트 빌드를 만들어 Steam에 올렸습니다.</li>
 </ul>
 </td>
 </tr>
@@ -63,19 +85,25 @@ Steam과 모바일 게임의 출시와 라이브 운영을 경험한 Unity 게�
 <p><code>Unity</code> <code>C#</code> <code>Addressables</code></p>
 </td>
 <td valign="top">
-<h4>새 컨텐츠</h4>
+<h4>도전 컨텐츠</h4>
 <ul>
-<li><b>도전 화면 구조 개선</b><br>보스 레이드 같은 도전 컨텐츠를 한데 모아 보여 주는 화면입니다. 화면 코드에 레이드 처리가 섞여 있어 새 컨텐츠를 더하기 어려웠습니다. 컨텐츠별 클래스로 옮기고 공통 인터페이스로 묶어, 화면 코드를 1,231줄에서 117줄로 줄였습니다.</li>
-<li><b>새 컨텐츠 4종</b><br>날마다 전장이 바뀌는 「진지 방어」, 상대를 차례로 이겨 연승을 쌓는 「게릴라 매치」, 능력을 단계별로 키우는 「속성 연구」의 화면과 연출을 만들었습니다. 「대진격」은 시즌 결과와 순위 화면 일부를 맡았습니다.</li>
+<li><b>도전 화면</b><br>보스 레이드, 대진격, 진지 방어를 한데 모아 보여 주는 화면입니다. 컨텐츠마다 <code>IChallengeContentHandler</code> 인터페이스를 구현하고, 화면은 등록된 컨텐츠를 차례로 카드로 보여 줍니다.</li>
+<li><b>진지 방어</b><br>날마다 새로 놓이는 전장을 골라 싸우는 컨텐츠입니다. 전장 지도, 전장 정보 창, 점수와 순위, 일일과 시즌 보상 창을 만들었습니다. 팀 편성과 전투 시작은 팀원이 만들었습니다.</li>
+<li><b>게릴라 매치</b><br>상대를 차례로 이겨 연승을 쌓는 컨텐츠입니다. 상대 목록, 전투 뒤 승패 연출, 연승 연출, 광고를 보고 다시 도전하는 기능을 만들었습니다.</li>
 </ul>
-<h4>성능</h4>
+<h4>성장과 순위</h4>
 <ul>
-<li><b>순위 화면의 서버 호출 83% 감소</b><br>순위 화면을 열면 보고 있지 않은 컨텐츠의 순위까지 서버에 모두 요청했습니다. 지금 보는 순위만 요청하고 한 번 받은 순위는 다시 쓰게 해, 화면을 열 때 호출이 12회에서 2회로 줄었습니다.</li>
+<li><b>속성 연구</b><br>속성마다 능력을 단계별로 키우는 화면입니다. 단계와 해금 조건을 계산하고, 화면을 열면 다음에 연구할 칸으로 이동합니다.</li>
+<li><b>순위</b><br>모험, 레이드, 대진격, 게릴라 매치의 순위 한 줄을 <code>RankSlot</code> 하나로 표시합니다. 순위를 누르면 그 유저의 팀이 열립니다. 보고 있는 순위만 서버에서 불러와 보관합니다.</li>
 </ul>
-<h4>라이브 서비스</h4>
+<h4>로비</h4>
 <ul>
-<li><b>CDN 배포</b><br>게임의 그림과 데이터 일부는 앱에 넣지 않고 파일 배포용 서버(CDN)에서 내려받습니다. 업데이트로 바뀐 파일을 Unity Addressables로 묶어 CDN에 올리는 일을 2026년 6월부터 맡았습니다.</li>
-<li><b>업데이트와 긴급 수정</b><br>이 게임의 업데이트 21회에 참여했습니다. 급한 버그는 개발 중인 다른 작업이 섞이지 않게, 고친 부분만 골라 옮겨(체리픽) 따로 빌드했습니다.</li>
+<li><b>움직이는 영웅</b><br>로비의 영웅을 누르면 공격, 인사 같은 동작을 합니다. 영웅별 동작과 나올 확률을 데이터 테이블에서 읽어 Spine 애니메이션으로 재생합니다.</li>
+</ul>
+<h4>배포</h4>
+<ul>
+<li><b>CDN 배포</b><br>게임의 그림과 데이터 일부는 앱에 넣지 않고 파일 배포용 서버(CDN)에서 내려받습니다. 업데이트로 바뀐 파일을 Unity Addressables로 묶어 CDN에 올렸습니다.</li>
+<li><b>라이브 업데이트</b><br>버전별 브랜치를 관리하고 Android 테스트 빌드를 만들어 Google Play 내부 테스트에 올렸습니다. 급한 버그는 고친 부분만 옮겨(체리픽) 따로 빌드했습니다.</li>
 </ul>
 </td>
 </tr>
@@ -96,15 +124,19 @@ Steam과 모바일 게임의 출시와 라이브 운영을 경험한 Unity 게�
 <p><code>Unity</code> <code>C#</code> <code>SQLite</code></p>
 </td>
 <td valign="top">
-<h4>시스템</h4>
-<ul>
-<li><b>업적</b><br>목표마다 얼마나 진행했는지를 기기 안의 데이터베이스(SQLite)에 저장합니다. 목표를 달성하면 Steam, Stove, Google Play의 업적도 함께 열립니다. 저장 구조부터 업적 목록 화면까지 만들었습니다.</li>
-<li><b>플레이 데이터 분석</b><br>유저가 고른 지역, 도달한 엔딩, 게임을 끝낸 지점 등 다섯 가지 기록을 Unity Analytics로 모아, 어디서 많이 그만두는지 살펴봤습니다.</li>
-</ul>
 <h4>전투</h4>
 <ul>
-<li><b>보스 전투</b><br>샴블즈는 적의 다음 행동을 보고 낼 카드를 정하는 게임입니다. 다음 행동을 미리 보여 주고 정해진 순서대로 공격하는 보스 두 종을 만들었습니다.</li>
+<li><b>보스 렉스</b><br>다음에 할 행동을 유저에게 미리 보여 주고, 정해진 패턴대로 공격하는 보스입니다. 약한 모습과 본모습 두 가지를 만들었습니다. 패턴마다 할 행동을 담아 두고 애니메이션에 맞춰 실행합니다.</li>
 <li><b>카드 9장과 버프 3종</b><br>내 방어도가 깎이면 모든 적에게 피해를 주는 「거친 갑옷」, 손에 든 카드의 비용을 낮추는 카드 등을 만들었습니다. 전투의 기본 구조는 팀원이 만들었습니다.</li>
+</ul>
+<h4>시스템</h4>
+<ul>
+<li><b>업적</b><br><code>AchievementEventManager</code>가 업적의 진행도를 올리고, 기기 안의 데이터베이스(SQLite)에 저장합니다. 달성하면 Steam, Stove, Google Play의 업적도 함께 엽니다. 업적 목록 화면도 만들었습니다.</li>
+<li><b>플레이 데이터 수집</b><br>유저가 고른 지역, 도달한 엔딩, 게임을 끝낸 지점 등 다섯 가지 기록을 Unity Analytics로 보냅니다.</li>
+</ul>
+<h4>메뉴</h4>
+<ul>
+<li><b>DLC와 설정</b><br>유료 추가 컨텐츠(DLC)를 샀는지에 따라 바뀌는 버튼과 설명 창, 해상도와 글자가 나오는 속도 설정을 만들었습니다.</li>
 </ul>
 </td>
 </tr>
@@ -120,16 +152,18 @@ Steam과 모바일 게임의 출시와 라이브 운영을 경험한 Unity 게�
 <td valign="top">
 <h4>VR 조작</h4>
 <ul>
-<li><b>물건 잡기</b><br>VR 컨트롤러로 물건을 집고 놓는 기능입니다. 물건 여러 개를 한 번에 잡으면, 놓을 때 하나만 떨어지고 나머지는 손에 붙어 있었습니다. 잡은 물건을 모두 배열에 담아 함께 놓이게 고쳤습니다.</li>
+<li><b>물건 잡기</b><br>VR 컨트롤러로 물건을 집고 놓습니다. 손 둘레의 공 모양 영역이 닿은 물건을 찾고, 잡은 물건을 배열에 담아 여러 개를 함께 잡고 놓을 수 있습니다.</li>
+<li><b>스마트폰과 자물쇠</b><br>게임 속 스마트폰을 손에 쥐고 카메라 불빛으로 어두운 곳을 비춥니다. 열쇠를 집어 자물쇠를 여는 장치도 만들었습니다.</li>
 </ul>
 <h4>공포 연출</h4>
 <ul>
-<li><b>쫓아오는 귀신</b><br>플레이어를 찾아 쫓아오는 적입니다. 언리얼의 Behavior Tree로 다음 행동을 고르고, NavMesh로 플레이어까지 가는 길을 찾게 했습니다.</li>
-<li><b>부딪히는 소리</b><br>물건이 부딪힌 속도와 재질에 따라 다른 소리가 나게 만들었습니다.</li>
+<li><b>쫓아오는 귀신</b><br>언리얼의 Behavior Tree로 귀신의 다음 행동을 고르고, NavMesh로 플레이어까지 가는 길을 찾습니다.</li>
+<li><b>이벤트</b><br>플레이어가 정해 둔 자리에 들어서면 컷신이나 이벤트가 시작됩니다.</li>
+<li><b>부딪히는 소리</b><br>물건이 부딪힌 속도와 재질을 언리얼 물리 기능에서 받아 알맞은 소리를 재생합니다.</li>
 </ul>
 <h4>현지화</h4>
 <ul>
-<li><b>13개 언어 자막</b><br>출시 뒤 여러 나라 유저가 자막을 요청했습니다. UI에 직접 적혀 있던 문장을 데이터 테이블로 옮기고, 고른 언어의 문장을 찾아 보여 주게 바꿨습니다.</li>
+<li><b>13개 언어 자막</b><br>자막 문장을 데이터 테이블에 모아 두고, 유저가 고른 언어의 문장을 찾아 목소리와 함께 보여 줍니다.</li>
 </ul>
 </td>
 </tr>
@@ -151,16 +185,17 @@ Steam과 모바일 게임의 출시와 라이브 운영을 경험한 Unity 게�
 <h4>하숙집</h4>
 <ul>
 <li><b>스스로 움직이는 이웃 (Utility AI)</b><br>하숙집에 사는 동물들이 다음에 할 일을 스스로 고릅니다. 기분, 성격, 가구까지의 거리로 행동마다 점수를 매기고, 점수가 높은 행동을 더 자주 고릅니다.</li>
-<li><b>방 돌려 보기</b><br>2D 도트 그림으로 된 방을 네 방향에서 볼 수 있습니다. 방이 도는 동안만 가구를 입체로 보여 주고, 멈추면 원래 도트 그림으로 돌아옵니다.</li>
+<li><b>방 돌려 보기</b><br>2D 도트 그림으로 된 방을 네 방향에서 볼 수 있습니다. 방이 도는 동안만 가구를 입체로 보여 주고, 멈추면 도트 그림으로 돌아옵니다.</li>
 </ul>
-<h4>미니게임</h4>
+<h4>카페 미니게임</h4>
 <ul>
-<li><b>재료 쌓기</b><br>카페에서 그릇에 재료를 떨어뜨려 쌓는 놀이입니다. 재료가 구르고 서로 기대는 움직임을 Unity의 물리 엔진 없이 직접 계산했습니다.</li>
+<li><b>미니게임 공통 구조</b><br>손님을 맞고, 놀이를 하고, 번 돈을 저장하는 진행은 <code>CafeFlow</code>가 맡습니다. 라떼 그리기나 과자 담기 같은 놀이는 <code>CafeGame</code>을 상속해 만듭니다.</li>
+<li><b>재료 쌓기</b><br>그릇에 재료를 떨어뜨려 쌓는 놀이입니다. 재료가 구르고 서로 기대는 움직임을 Unity의 물리 엔진 없이 직접 계산합니다.</li>
 </ul>
-<h4>안정성</h4>
+<h4>저장과 개발 도구</h4>
 <ul>
-<li><b>저장 보호와 기기 변경</b><br>저장 파일에 문제가 생기면 원래 파일을 남겨 두고 이유를 알려 줍니다. 휴대폰을 바꿀 때는 저장 내용을 글자로 복사해 새 휴대폰에 붙여 넣으면 이어서 할 수 있습니다.</li>
-<li><b>자동 테스트</b><br>가구 배치나 재료 쌓기 같은 게임 규칙이 맞는지 코드로 확인합니다. 테스트는 550개가 넘습니다.</li>
+<li><b>저장과 기기 변경</b><br>저장 파일에 문제가 생기면 원래 파일을 남겨 두고 이유를 알려 줍니다. 저장 내용을 글자로 복사해 새 휴대폰에서 이어 할 수도 있습니다.</li>
+<li><b>자동 테스트와 그림 검사</b><br>가구 배치나 재료 쌓기 같은 규칙을 코드로 테스트합니다. 새 그림은 테두리 색과 크기가 기존 그림과 맞는지 Python으로 검사합니다.</li>
 </ul>
 </td>
 </tr>
@@ -174,19 +209,20 @@ Steam과 모바일 게임의 출시와 라이브 운영을 경험한 Unity 게�
 <p><code>C#</code> <code>Unity 6</code></p>
 </td>
 <td valign="top">
-<h4>저장</h4>
+<h4>저장과 시간</h4>
 <ul>
-<li><b>안전한 저장</b><br>저장하는 도중에 게임이 꺼져도 이전 파일이 남도록, 임시 파일에 먼저 쓴 뒤 교체합니다. 파일을 읽지 못하면 백업에서 복구합니다.</li>
+<li><b>저장</b><br>임시 파일에 먼저 쓴 뒤 교체하고, 파일을 읽지 못하면 백업에서 복구합니다. 게임을 내리거나 끌 때 자동으로 저장합니다.</li>
 <li><b>시간이 지나면 차는 하트</b><br>모바일 게임에서 시간이 지나면 하나씩 차는 하트를 계산합니다. 게임을 꺼 둔 시간도 더해 줍니다.</li>
 </ul>
-<h4>화면과 성능</h4>
+<h4>화면</h4>
 <ul>
 <li><b>팝업</b><br>「정말 삭제할까요?」 같은 창을 띄우고 유저의 답을 코드 한 줄(<code>await</code>)로 받습니다. 창이 여러 개 겹쳐 있으면 맨 위부터 닫힙니다.</li>
-<li><b>오브젝트 풀</b><br>총알처럼 자주 생기고 사라지는 물체를 매번 새로 만들지 않고 다시 씁니다. 다 쓴 물체를 두 번 돌려주는 실수는 바로 오류로 알려 줍니다.</li>
+<li><b>화면 전환</b><br>화면을 덮은 동안 다음 화면을 불러오고, 준비가 끝나면 다시 보여 줍니다. 덮여 있을 때는 유저의 터치를 막습니다.</li>
 </ul>
-<h4>품질</h4>
+<h4>오브젝트와 소리</h4>
 <ul>
-<li><b>자동 테스트</b><br>라이브러리를 고친 뒤 기존 기능이 그대로인지 확인하는 테스트를 1,100개 넘게 작성했습니다.</li>
+<li><b>오브젝트 풀</b><br>총알처럼 자주 생기고 사라지는 물체를 매번 새로 만들지 않고 다시 씁니다.</li>
+<li><b>소리</b><br>효과음과 배경음을 재생하고, 배경음을 바꿀 때 소리를 서서히 줄이고 키웁니다.</li>
 </ul>
 </td>
 </tr>
@@ -201,7 +237,8 @@ Steam과 모바일 게임의 출시와 라이브 운영을 경험한 Unity 게�
 <td valign="top">
 <h4>이동</h4>
 <ul>
-<li><b>벽 충돌</b><br>캐릭터가 벽에 비스듬히 부딪혀도 멈추지 않고 벽을 따라 미끄러집니다. 물체를 감싼 상자(AABB)끼리 겹치는지를 방향마다 따로 검사했습니다.</li>
+<li><b>벽 충돌</b><br>캐릭터가 벽에 비스듬히 부딪히면 벽을 따라 미끄러집니다. 물체를 감싼 상자(AABB)끼리 겹치는지를 방향마다 따로 검사합니다.</li>
+<li><b>3인칭 카메라</b><br>캐릭터 뒤를 따라다니며, 마우스로 캐릭터 둘레를 도는 카메라입니다.</li>
 </ul>
 <h4>렌더링</h4>
 <ul>
@@ -223,11 +260,12 @@ Steam과 모바일 게임의 출시와 라이브 운영을 경험한 Unity 게�
 <h4>플레이어</h4>
 <ul>
 <li><b>네 가지 변신</b><br>플레이어는 물총, 부채, 연필, 가위로 변신합니다. 모습마다 다른 이동과 공격을 구현했습니다.</li>
+<li><b>연필 색 바꾸기</b><br>연필로 변신하면 색을 바꿀 수 있습니다. 바닥의 늪과 색을 맞춰 건너고, 같은 색 벽에는 붙습니다.</li>
 </ul>
 <h4>보스</h4>
 <ul>
 <li><b>에어컨 보스</b><br>약한 바람과 강한 바람을 번갈아 불다가 지칩니다. 바람이 셀수록 장애물이 빠르게 날아옵니다.</li>
-<li><b>청소기 보스</b><br>보스와 같은 색의 종이를 맞혀야 체력이 줄고, 다른 색을 맞히면 탄막으로 반격합니다.</li>
+<li><b>청소기 보스</b><br>보스와 같은 색의 종이를 맞혀야 체력이 줄고, 다른 색을 맞히면 탄막으로 반격합니다. 물총과 부채로 종이를 모아 떨어뜨리는 장치도 만들었습니다.</li>
 </ul>
 <h4>팀장</h4>
 <ul>
