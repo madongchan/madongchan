@@ -4,15 +4,27 @@
 
 <p align="center">
 <b>Unity 게임 클라이언트 개발자</b><br>
-게임 속 시스템과 UI, 팀이 함께 쓰는 개발 도구를 만듭니다.
+게임 속 시스템과 UI, 팀이 함께 쓰는 개발 도구를 만듭니다.<br>
+지금은 <a href="https://github.com/madongchan/madongchan/blob/main/games/hamstay.md">쪼꼬미즈 : 햄스테이</a>를 혼자 만들고 있습니다.
 </p>
 
 <p align="center">
-<img src="https://img.shields.io/badge/Unity-222c37?style=flat-square&logo=unity&logoColor=white" alt="Unity">
-<img src="https://img.shields.io/badge/C%23-68217a?style=flat-square" alt="C#">
-<img src="https://img.shields.io/badge/Unreal_Blueprint-0e1128?style=flat-square&logo=unrealengine&logoColor=white" alt="Unreal Blueprint">
-<img src="https://img.shields.io/badge/C++-00599c?style=flat-square&logo=cplusplus&logoColor=white" alt="C++">
-<img src="https://img.shields.io/badge/HLSL-2f6f4f?style=flat-square" alt="HLSL">
+<img src="docs/badge/unity.png" height="32" alt="Unity">
+<img src="docs/badge/csharp.png" height="32" alt="C#">
+<img src="docs/badge/ugui.png" height="32" alt="uGUI">
+<img src="docs/badge/addressables.png" height="32" alt="Addressables">
+<img src="docs/badge/unitask.png" height="32" alt="UniTask">
+<img src="docs/badge/spine.png" height="32" alt="Spine"><br>
+<img src="docs/badge/unreal.png" height="32" alt="Unreal Blueprint">
+<img src="docs/badge/cpp.png" height="32" alt="C++">
+<img src="docs/badge/dx11.png" height="32" alt="DirectX 11">
+<img src="docs/badge/hlsl.png" height="32" alt="HLSL">
+<img src="docs/badge/sqlite.png" height="32" alt="SQLite">
+<img src="docs/badge/python.png" height="32" alt="Python"><br>
+<img src="docs/badge/steam.png" height="32" alt="Steam">
+<img src="docs/badge/gplay.png" height="32" alt="Google Play">
+<img src="docs/badge/appstore.png" height="32" alt="App Store">
+<img src="docs/badge/git.png" height="32" alt="Git">
 </p>
 
 <p align="center"><a href="mailto:mdc0078@gmail.com">mdc0078@gmail.com</a> &nbsp;·&nbsp; <a href="https://onesside-world.tistory.com/">onesside-world 블로그</a></p>
