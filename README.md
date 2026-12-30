@@ -1,6 +1,6 @@
 <img align="left" width="440" src="https://github.com/madongchan/madongchan/assets/63357336/b57da0f9-1dc7-4b45-b7ca-7112e56e2845" alt="DONGCHAN">
 
-<h2>마동찬 &nbsp;<sup><sub>Ma Dong Chan</sub></sup></h2>
+<h3>마동찬 &nbsp;Ma Dong Chan</h3>
 
 **Unity 게임 클라이언트 개발자** · [mdc0078@gmail.com](mailto:mdc0078@gmail.com)
 
