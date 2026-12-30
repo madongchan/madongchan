@@ -60,21 +60,21 @@ Unity 게임 클라이언트 개발자입니다. 게임을 만들면서 되풀�
 </td>
 </tr>
 <tr>
-<td width="38%"><a href="https://store.steampowered.com/app/3297360/"><img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3297360/header.jpg" width="100%" alt="We're Here, Papa"></a></td>
+<td width="38%"><a href="https://github.com/madongchan/madongchan/blob/main/games/papa.md"><img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3297360/header.jpg" width="100%" alt="We're Here, Papa"></a></td>
 <td>
-<h4><a href="https://store.steampowered.com/app/3297360/">We're Here, Papa</a></h4>
+<h4><a href="https://github.com/madongchan/madongchan/blob/main/games/papa.md">We're Here, Papa</a></h4>
 <p>Steam VR 공포 게임</p>
 <ul>
 <li>Behavior Tree와 NavMesh로 추적 AI 구현</li>
 <li>VR 상호작용과 13개 언어 현지화 구현</li>
 </ul>
 <p><code>Unreal Engine</code> <code>C++</code></p>
-<p><a href="https://store.steampowered.com/app/3297360/">Steam에서 보기</a></p>
+<p><a href="https://github.com/madongchan/madongchan/blob/main/games/papa.md">자세히 보기</a></p>
 </td>
 </tr>
 </table>
 
-## 개인 작업
+## 개인·팀 작업
 
 <table>
 <tr>
@@ -87,6 +87,7 @@ Unity 게임 클라이언트 개발자입니다. 게임을 만들면서 되풀�
 <li>성격 질문에 답한 대로 햄스터의 행동이 달라집니다</li>
 </ul>
 <p><code>Unity</code> <code>C#</code></p>
+<p><a href="https://github.com/madongchan/madongchan/blob/main/games/hamstay.md">자세히 보기</a></p>
 </td>
 </tr>
 <tr>
@@ -99,6 +100,7 @@ Unity 게임 클라이언트 개발자입니다. 게임을 만들면서 되풀�
 <li>햄스테이에서 실제로 쓰면서 고칩니다</li>
 </ul>
 <p><code>C#</code> <code>Unity 6</code></p>
+<p><a href="https://github.com/madongchan/madongchan/blob/main/games/unicore.md">자세히 보기</a></p>
 </td>
 </tr>
 <tr>
@@ -111,13 +113,26 @@ Unity 게임 클라이언트 개발자입니다. 게임을 만들면서 되풀�
 <li>노멀 매핑, 퐁 조명, 점 조명을 HLSL로 구현</li>
 </ul>
 <p><code>C++</code> <code>DirectX 11</code> <code>HLSL</code></p>
+<p><a href="https://github.com/madongchan/madongchan/blob/main/games/dx11.md">자세히 보기</a></p>
+</td>
+</tr>
+<tr>
+<td width="46%"><a href="https://github.com/madongchan/madongchan/blob/main/games/nametag.md"><img src="docs/nametag.jpg" width="100%" alt="이름표는 멈추지 않아!"></a></td>
+<td>
+<h3><a href="https://github.com/madongchan/NameTagGame">이름표는 멈추지 않아!</a></h3>
+<p>Google Play에 출시한 2D 플랫포머. 6인 팀의 팀장과 클라이언트 개발.</p>
+<ul>
+<li>네 가지로 변신하는 주인공과 보스 둘을 구현</li>
+<li>2022 홍익대 공모전 우수상</li>
+</ul>
+<p><code>Unity</code> <code>C#</code></p>
+<p><a href="https://github.com/madongchan/madongchan/blob/main/games/nametag.md">자세히 보기</a></p>
 </td>
 </tr>
 </table>
 
 ## 다른 저장소
 
-- [이름표는 멈추지 않아!](https://github.com/madongchan/NameTagGame) Google Play에 출시한 2D 플랫포머. 6인 팀의 팀장과 클라이언트를 맡았고, 2022 홍익대 공모전 우수상을 받았습니다.
 - [Unity-Practice](https://github.com/madongchan/Unity-Practice) 좀비 멀티플레이 예제의 조작 변경과 디자인 패턴 정리
 - [Algorithm-Practice](https://github.com/madongchan/Algorithm-Practice) CodinGame, 백준, LeetCode 풀이와 설명
 
