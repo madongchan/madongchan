@@ -137,7 +137,7 @@ Unity 게임 클라이언트 개발자입니다. 게임을 만들면서 되풀�
 <p><b>기간</b> 2023.07 ~ 2025.02 (입사 전후 팀 활동 포함)<br>
 <b>인원</b> 5명 (기획 1, 그래픽 3, 클라이언트 1)<br>
 <b>출시</b> <a href="https://store.steampowered.com/app/3297360/">Steam</a> (2024.12)</p>
-<p><code>Unreal Engine</code> <code>C++</code></p>
+<p><code>Unreal Engine</code> <code>Blueprint</code></p>
 </td>
 <td valign="top">
 <b>손</b>
